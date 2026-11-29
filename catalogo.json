@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T19:39:38.138Z",
+ "generado": "2026-11-29T23:32:11.059Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -176,6 +176,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 36000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5952,
+   "titulo": "Dead Cells (PS4® & PS5®)",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 65999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Dead Cells (PS4® & PS5®)",
+     "imagen": "img/dead-cells-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 65999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 65999,
      "hay": true
     }
    ]
