@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T22:25:12.214Z",
+ "generado": "2026-11-30T22:55:59.668Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -240,6 +240,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5973,
+   "titulo": "Call of Duty®: Vanguard - Standard Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Vanguard - Standard Edition",
+     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
      "hay": true
     }
    ]
