@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T23:32:11.059Z",
+ "generado": "2026-11-30T00:32:07.071Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -2143,7 +2143,7 @@
    "titulo": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
    "gancho": null,
    "clase": "individual",
-   "desde": 195000,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2156,13 +2156,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2875,7 +2875,7 @@
    "titulo": "Crash™ + Spyro™ Triple Play Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 49999,
+   "desde": 22999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2896,13 +2896,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 49999,
+     "precio": 22999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 49999,
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -3881,7 +3881,7 @@
    "titulo": "Fallout 76 PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 22999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3894,13 +3894,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 22999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -4204,7 +4204,7 @@
    "titulo": "Ghost of Tsushima DIRECTOR’S CUT",
    "gancho": null,
    "clase": "individual",
-   "desde": 49999,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4217,13 +4217,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 49999,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 49999,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -4407,7 +4407,7 @@
    "titulo": "Grand Theft Auto V (PS4™ & PS5™)",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4420,13 +4420,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6009,7 +6009,7 @@
    "titulo": "MLB® The Show™ 26",
    "gancho": null,
    "clase": "individual",
-   "desde": 162000,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6022,13 +6022,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 162000,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 162000,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -6738,7 +6738,7 @@
    "titulo": "Persona 5 Royal",
    "gancho": null,
    "clase": "individual",
-   "desde": 195000,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6751,13 +6751,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -8506,7 +8506,7 @@
    "titulo": "The Last of Us Part II",
    "gancho": null,
    "clase": "individual",
-   "desde": 130000,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8519,13 +8519,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 130000,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 130000,
+     "precio": 65999,
      "hay": true
     }
    ]
