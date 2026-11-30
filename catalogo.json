@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T02:10:19.794Z",
+ "generado": "2026-11-30T12:41:59.879Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -152,7 +152,7 @@
    "clase": "combo",
    "desde": 23000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-5960.jpg",
    "juegos": [
     {
      "titulo": "Burnout Paradise Remastered",
