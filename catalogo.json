@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T02:08:20.928Z",
+ "generado": "2026-11-30T02:10:19.794Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -159,8 +159,16 @@
      "imagen": "img/burnout-paradise-remastered.webp"
     },
     {
-     "titulo": "Batman Arkham Colection",
-     "imagen": "img/batman-arkham-colection.webp"
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Asylum",
+     "imagen": "img/batman-arkham-asylum.webp"
+    },
+    {
+     "titulo": "Batman: Arkham City",
+     "imagen": "img/batman-arkham-city.webp"
     }
    ],
    "opciones": [
