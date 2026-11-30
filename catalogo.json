@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-30T14:41:57.776Z",
+ "generado": "2026-11-30T20:33:37.194Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -106,41 +106,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5383,
-   "titulo": "COMBO GTAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 47000,
-   "hay": true,
-   "portada": "img/combo-5383.jpg",
-   "juegos": [
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Grand Theft Auto V (PS4™ & PS5™)",
-     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 47000,
      "hay": true
     }
    ]
