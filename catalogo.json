@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:52:37.286Z",
+ "generado": "2026-12-01T13:52:31.686Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -84,7 +84,7 @@
    "titulo": "COMBO CRASHKOMBAT",
    "gancho": null,
    "clase": "combo",
-   "desde": 30000,
+   "desde": 28000,
    "hay": true,
    "portada": "img/combo-5635.jpg",
    "juegos": [
@@ -105,7 +105,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 30000,
+     "precio": 28000,
      "hay": true
     }
    ]
@@ -1004,7 +1004,7 @@
    "titulo": "COMBO DIVCALLMAN",
    "gancho": null,
    "clase": "combo",
-   "desde": 28000,
+   "desde": 26000,
    "hay": true,
    "portada": "img/combo-139.jpg",
    "juegos": [
@@ -1025,7 +1025,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 28000,
+     "precio": 26000,
      "hay": true
     }
    ]
