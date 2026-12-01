@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T01:43:07.930Z",
+ "generado": "2026-12-01T02:43:14.652Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -2599,7 +2599,7 @@
    "titulo": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 195000,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2612,13 +2612,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 195000,
+     "precio": 65999,
      "hay": true
     }
    ]
