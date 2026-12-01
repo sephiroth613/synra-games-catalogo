@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T18:36:42.776Z",
+ "generado": "2026-12-01T23:04:37.902Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -724,35 +724,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5578,
-   "titulo": "Disney/Pixar Toy Story 3 Complete Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 100000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Disney/Pixar Toy Story 3 Complete Edition",
-     "imagen": "img/disney-pixar-toy-story-3-complete-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 100000,
      "hay": true
     }
    ]
@@ -3748,6 +3719,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 130000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5578,
+   "titulo": "Disney/Pixar Toy Story 3 Complete Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 100000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Disney/Pixar Toy Story 3 Complete Edition",
+     "imagen": "img/disney-pixar-toy-story-3-complete-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 100000,
      "hay": true
     }
    ]
