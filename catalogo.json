@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T14:53:03.836Z",
+ "generado": "2026-12-01T18:04:38.340Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -811,35 +811,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 95000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5575,
-   "titulo": "Horizon Forbidden West™",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 162000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Horizon Forbidden West™",
-     "imagen": "img/horizon-forbidden-west.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 162000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 162000,
      "hay": true
     }
    ]
@@ -4883,6 +4854,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 65999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5575,
+   "titulo": "Horizon Forbidden West™",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 162000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Horizon Forbidden West™",
+     "imagen": "img/horizon-forbidden-west.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 162000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 162000,
      "hay": true
     }
    ]
