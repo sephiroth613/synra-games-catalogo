@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T23:04:37.902Z",
+ "generado": "2026-12-02T00:27:07.276Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -753,35 +753,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5776,
-   "titulo": "FC 27",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 95000,
-   "hay": true,
-   "portada": "img/combo-5776.jpg",
-   "juegos": [
-    {
-     "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 &amp; PS5",
-     "imagen": "img/ea-sports-fc-27-standard-edition-ps4-amp-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 95000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 95000,
      "hay": true
     }
    ]
