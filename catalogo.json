@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-02T12:37:55.426Z",
+ "generado": "2026-12-02T22:03:53.007Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -152,6 +152,71 @@
    ]
   },
   {
+   "id": 5971,
+   "titulo": "COMBO CODMODERWARFA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": "img/combo-5971.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty: Vanguard - Standard Edition",
+     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5105,
    "titulo": "COMBO BATTLCODMODER2",
    "gancho": null,
@@ -269,71 +334,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5971,
-   "titulo": "COMBO CODMODERWARFA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 40000,
-   "hay": true,
-   "portada": "img/combo-5971.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty: Vanguard - Standard Edition",
-     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 40000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 40000,
      "hay": true
     }
    ]
