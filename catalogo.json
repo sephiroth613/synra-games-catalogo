@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T01:28:29.222Z",
+ "generado": "2026-12-03T01:30:29.614Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -371,6 +371,47 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6008,
+   "titulo": "COMBO CRASHMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6008.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": "img/spyro-reignited-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
      "hay": true
     }
    ]
