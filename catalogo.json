@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-03T01:06:16.339Z",
+ "generado": "2026-12-03T01:08:54.348Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -217,6 +217,43 @@
    ]
   },
   {
+   "id": 6006,
+   "titulo": "COMBO MOTOGMORTACHILD",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 25000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MotoGP22 PS4 & PS5",
+     "imagen": "img/motogp22-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 25000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 25000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5105,
    "titulo": "COMBO BATTLCODMODER2",
    "gancho": null,
@@ -334,43 +371,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6006,
-   "titulo": "COMBO MOTOGMORTACHILD",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 25000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "MotoGP22 PS4 & PS5",
-     "imagen": "img/motogp22-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 25000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 25000,
      "hay": true
     }
    ]
