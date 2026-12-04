@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T13:39:31.254Z",
+ "generado": "2026-12-04T15:39:26.352Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -258,7 +258,7 @@
    "titulo": "COMBO BATTLCODMODER2",
    "gancho": null,
    "clase": "combo",
-   "desde": 36000,
+   "desde": 34000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -283,7 +283,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 36000,
+     "precio": 34000,
      "hay": true
     }
    ]
