@@ -1,43 +1,8 @@
 {
- "generado": "2026-12-03T12:24:08.174Z",
+ "generado": "2026-12-04T01:24:11.965Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
-  {
-   "id": 5783,
-   "titulo": "CRASH & KOMBAT PACK",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": "img/combo-5783.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    }
-   ]
-  },
   {
    "id": 5782,
    "titulo": "COMBO CRASHCODMODER",
@@ -75,6 +40,41 @@
      "consola": "PS5",
      "rol": "",
      "precio": 36000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5783,
+   "titulo": "CRASH & KOMBAT PACK",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": "img/combo-5783.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22000,
      "hay": true
     }
    ]
