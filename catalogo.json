@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T01:24:11.965Z",
+ "generado": "2026-12-04T02:24:14.342Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -536,6 +536,64 @@
      "consola": "PS5",
      "rol": "",
      "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6026,
+   "titulo": "Sniper Elite 4",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Sniper Elite 4",
+     "imagen": "img/sniper-elite-4.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6025,
+   "titulo": "SNIPER WARRIOR ELITE",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "SNIPER WARRIOR ELITE",
+     "imagen": "img/sniper-warrior-elite.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
      "hay": true
     }
    ]
