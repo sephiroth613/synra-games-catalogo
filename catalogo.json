@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T12:00:23.807Z",
+ "generado": "2026-12-05T16:41:42.164Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -923,39 +923,6 @@
    ]
   },
   {
-   "id": 5637,
-   "titulo": "Sniper Ghost Warrior Contracts 1 & 2 Double Pack",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 162000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Sniper Ghost Warrior Contracts",
-     "imagen": "img/sniper-ghost-warrior-contracts.webp"
-    },
-    {
-     "titulo": "Sniper Ghost Warrior Contracts 2",
-     "imagen": "img/sniper-ghost-warrior-contracts-2.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 162000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 162000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5809,
    "titulo": "The Binding of Isaac: Rebirth",
    "gancho": null,
@@ -980,35 +947,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5633,
-   "titulo": "Ultra Street Fighter™ IV",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 100000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Ultra Street Fighter™ IV",
-     "imagen": "img/ultra-street-fighter-iv.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 100000,
      "hay": true
     }
    ]
@@ -8218,6 +8156,39 @@
    ]
   },
   {
+   "id": 5637,
+   "titulo": "Sniper Ghost Warrior Contracts 1 & 2 Double Pack",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 162000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Sniper Ghost Warrior Contracts",
+     "imagen": "img/sniper-ghost-warrior-contracts.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts 2",
+     "imagen": "img/sniper-ghost-warrior-contracts-2.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 162000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 162000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 42,
    "titulo": "Sniper Ghost Warrior Contracts 2",
    "gancho": null,
@@ -9724,6 +9695,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 65999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5633,
+   "titulo": "Ultra Street Fighter™ IV",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 100000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Ultra Street Fighter™ IV",
+     "imagen": "img/ultra-street-fighter-iv.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 100000,
      "hay": true
     }
    ]
