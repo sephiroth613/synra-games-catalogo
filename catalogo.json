@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T17:04:05.882Z",
+ "generado": "2026-12-05T17:41:05.093Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -507,6 +507,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 130000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6046,
+   "titulo": "Nioh 2 Remastered – The Complete Edition PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Nioh 2 Remastered – The Complete Edition PS4 & PS5",
+     "imagen": "img/nioh-2-remastered-the-complete-edition-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
