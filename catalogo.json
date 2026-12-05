@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-05T00:48:26.798Z",
+ "generado": "2026-12-05T12:00:23.807Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -507,6 +507,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 130000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6042,
+   "titulo": "RESIDENT EVIL 7 biohazard",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 49999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "RESIDENT EVIL 7 biohazard",
+     "imagen": "img/resident-evil-7-biohazard.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 49999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 49999,
      "hay": true
     }
    ]
