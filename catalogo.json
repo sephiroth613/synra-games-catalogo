@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T19:33:21.937Z",
+ "generado": "2026-12-06T23:33:20.541Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -417,35 +417,6 @@
    ]
   },
   {
-   "id": 5952,
-   "titulo": "Dead Cells (PS4® & PS5®)",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 65999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Dead Cells (PS4® & PS5®)",
-     "imagen": "img/dead-cells-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 65999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 65999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5956,
    "titulo": "Dead Island - Series Bundle",
    "gancho": null,
@@ -850,6 +821,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5952,
+   "titulo": "Dead Cells (PS4® & PS5®)",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 65999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Dead Cells (PS4® & PS5®)",
+     "imagen": "img/dead-cells-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 65999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 65999,
      "hay": true
     }
    ]
