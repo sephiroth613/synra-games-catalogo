@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T15:34:13.410Z",
+ "generado": "2026-12-06T19:33:21.937Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -507,6 +507,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 130000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6060,
+   "titulo": "Minecraft Dungeons",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 65999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Minecraft Dungeons",
+     "imagen": "img/minecraft-dungeons.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 65999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 65999,
      "hay": true
     }
    ]
