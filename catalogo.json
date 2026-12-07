@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-06T23:33:20.541Z",
+ "generado": "2026-12-07T12:56:37.394Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -176,47 +176,6 @@
    ]
   },
   {
-   "id": 5960,
-   "titulo": "COMBO BATMANBURNOUT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-5960.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Knight",
-     "imagen": "img/batman-arkham-knight.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Asylum",
-     "imagen": "img/batman-arkham-asylum.webp"
-    },
-    {
-     "titulo": "Batman: Arkham City",
-     "imagen": "img/batman-arkham-city.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6008,
    "titulo": "COMBO CRASHMORTA",
    "gancho": null,
@@ -295,6 +254,47 @@
    ]
   },
   {
+   "id": 5960,
+   "titulo": "COMBO BATMANBURNOUT",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": "img/combo-5960.jpg",
+   "juegos": [
+    {
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Asylum",
+     "imagen": "img/batman-arkham-asylum.webp"
+    },
+    {
+     "titulo": "Batman: Arkham City",
+     "imagen": "img/batman-arkham-city.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5105,
    "titulo": "COMBO BATTLCODMODER2",
    "gancho": null,
@@ -330,64 +330,6 @@
    ]
   },
   {
-   "id": 5957,
-   "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 100000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
-     "imagen": "img/call-of-duty-infinite-warfare-digital-deluxe.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5955,
-   "titulo": "Call of Duty®: Infinite Warfare - Legacy Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 100000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Infinite Warfare - Legacy Edition",
-     "imagen": "img/call-of-duty-infinite-warfare-legacy-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5973,
    "titulo": "Call of Duty®: Vanguard - Standard Edition",
    "gancho": null,
@@ -412,72 +354,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5956,
-   "titulo": "Dead Island - Series Bundle",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Dead Island Definitive Edition",
-     "imagen": "img/dead-island-definitive-edition.webp"
-    },
-    {
-     "titulo": "Dead Island: Riptide Definitive Edition",
-     "imagen": "img/dead-island-riptide-definitive-edition.webp"
-    },
-    {
-     "titulo": "Dead Island 2 Ultimate Edition",
-     "imagen": "img/dead-island-2-ultimate-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5954,
-   "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 130000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
-     "imagen": "img/dragon-ball-z-kakarot-master-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 130000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 130000,
      "hay": true
     }
    ]
@@ -565,35 +441,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5958,
-   "titulo": "Sackboy: A Big Adventure Digital Deluxe Edition PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 100000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Sackboy: A Big Adventure Digital Deluxe Edition PS4 & PS5",
-     "imagen": "img/sackboy-a-big-adventure-digital-deluxe-edition-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 100000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 100000,
      "hay": true
     }
    ]
@@ -793,6 +640,64 @@
    ]
   },
   {
+   "id": 5957,
+   "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 100000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
+     "imagen": "img/call-of-duty-infinite-warfare-digital-deluxe.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5955,
+   "titulo": "Call of Duty®: Infinite Warfare - Legacy Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 100000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Infinite Warfare - Legacy Edition",
+     "imagen": "img/call-of-duty-infinite-warfare-legacy-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5785,
    "titulo": "Crash Bandicoot™ Bundle - N. Sane Trilogy + CTR Nitro-Fueled",
    "gancho": null,
@@ -850,6 +755,72 @@
      "consola": "PS5",
      "rol": "",
      "precio": 65999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5956,
+   "titulo": "Dead Island - Series Bundle",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Dead Island Definitive Edition",
+     "imagen": "img/dead-island-definitive-edition.webp"
+    },
+    {
+     "titulo": "Dead Island: Riptide Definitive Edition",
+     "imagen": "img/dead-island-riptide-definitive-edition.webp"
+    },
+    {
+     "titulo": "Dead Island 2 Ultimate Edition",
+     "imagen": "img/dead-island-2-ultimate-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5954,
+   "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 130000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
+     "imagen": "img/dragon-ball-z-kakarot-master-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 130000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -937,6 +908,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5958,
+   "titulo": "Sackboy: A Big Adventure Digital Deluxe Edition PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 100000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Sackboy: A Big Adventure Digital Deluxe Edition PS4 & PS5",
+     "imagen": "img/sackboy-a-big-adventure-digital-deluxe-edition-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 100000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 100000,
      "hay": true
     }
    ]
