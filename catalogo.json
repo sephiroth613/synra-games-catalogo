@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T15:17:36.233Z",
+ "generado": "2026-12-07T23:16:35.449Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -325,35 +325,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5973,
-   "titulo": "Call of Duty®: Vanguard - Standard Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 22999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Vanguard - Standard Edition",
-     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22999,
      "hay": true
     }
    ]
@@ -721,6 +692,35 @@
    ]
   },
   {
+   "id": 5973,
+   "titulo": "Call of Duty®: Vanguard - Standard Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Vanguard - Standard Edition",
+     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5785,
    "titulo": "Crash Bandicoot™ Bundle - N. Sane Trilogy + CTR Nitro-Fueled",
    "gancho": null,
@@ -849,35 +849,6 @@
    ]
   },
   {
-   "id": 5666,
-   "titulo": "DUCATI - 90th Anniversary",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "DUCATI - 90th Anniversary",
-     "imagen": "img/ducati-90th-anniversary.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5811,
    "titulo": "Metal Gear Solid V: The Definitive Experience",
    "gancho": null,
@@ -902,35 +873,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 65999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5665,
-   "titulo": "MXGP - The Official Motocross Videogame",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "MXGP - The Official Motocross Videogame",
-     "imagen": "img/mxgp-the-official-motocross-videogame.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
      "hay": true
     }
    ]
@@ -4022,6 +3964,35 @@
    ]
   },
   {
+   "id": 5666,
+   "titulo": "DUCATI - 90th Anniversary",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "DUCATI - 90th Anniversary",
+     "imagen": "img/ducati-90th-anniversary.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5376,
    "titulo": "Dying Light - Essentials Edition",
    "gancho": null,
@@ -6720,6 +6691,35 @@
     {
      "titulo": "MotoGP™25",
      "imagen": "img/motogp25.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5665,
+   "titulo": "MXGP - The Official Motocross Videogame",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MXGP - The Official Motocross Videogame",
+     "imagen": "img/mxgp-the-official-motocross-videogame.webp"
     }
    ],
    "opciones": [
