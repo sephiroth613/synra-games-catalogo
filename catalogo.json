@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T23:50:26.925Z",
+ "generado": "2026-12-08T17:09:23.849Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -149,7 +149,7 @@
    "titulo": "COMBO CRASHKOMBAT",
    "gancho": null,
    "clase": "combo",
-   "desde": 28000,
+   "desde": 26000,
    "hay": true,
    "portada": "img/combo-5635.jpg",
    "juegos": [
@@ -170,7 +170,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 28000,
+     "precio": 26000,
      "hay": true
     }
    ]
@@ -470,35 +470,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5982,
-   "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 65999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
-     "imagen": "img/teenage-mutant-ninja-turtles-shredder-s-revenge.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 65999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 65999,
      "hay": true
     }
    ]
@@ -902,6 +873,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5982,
+   "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 65999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
+     "imagen": "img/teenage-mutant-ninja-turtles-shredder-s-revenge.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 65999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 65999,
      "hay": true
     }
    ]
