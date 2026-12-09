@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T20:45:26.134Z",
+ "generado": "2026-12-09T21:23:31.088Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1312,6 +1312,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 4921,
+   "titulo": "Assassin's Creed Chronicles – Trilogy",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed Chronicles: China",
+     "imagen": "img/assassin-s-creed-chronicles-china.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Chronicles: India",
+     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Chronicles: Russia",
+     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
      "hay": true
     }
    ]
