@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-08T20:10:11.937Z",
+ "generado": "2026-12-09T12:44:50.800Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -542,35 +542,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 32000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5701,
-   "titulo": "BeamNG.drive",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 65999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "BeamNG.drive",
-     "imagen": "img/beamng-drive.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 65999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 65999,
      "hay": true
     }
    ]
@@ -1942,6 +1913,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 100000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5701,
+   "titulo": "BeamNG.drive",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 65999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "BeamNG.drive",
+     "imagen": "img/beamng-drive.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 65999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 65999,
      "hay": true
     }
    ]
