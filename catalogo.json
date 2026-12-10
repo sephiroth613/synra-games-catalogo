@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T03:23:43.716Z",
+ "generado": "2026-12-10T13:12:37.462Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -451,6 +451,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6106,
+   "titulo": "Stardew Valley",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Stardew Valley",
+     "imagen": "img/stardew-valley.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
