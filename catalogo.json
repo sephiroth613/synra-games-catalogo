@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T13:12:37.462Z",
+ "generado": "2026-12-10T14:11:56.348Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -2194,7 +2194,7 @@
    "titulo": "Bloodborne™",
    "gancho": null,
    "clase": "individual",
-   "desde": 65999,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2207,13 +2207,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 65999,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 65999,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -6261,7 +6261,7 @@
    "titulo": "Metro Exodus: Gold Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 22999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6274,13 +6274,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 22999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -7731,7 +7731,7 @@
    "titulo": "resident evil 4 HD",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7744,13 +7744,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -7875,6 +7875,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 195000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 39,
+   "titulo": "Resident Evil Requiem",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 130000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Resident Evil Requiem",
+     "imagen": "img/resident-evil-requiem.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 130000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8712,7 +8741,7 @@
    "titulo": "Spyro™ Reignited Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 162000,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8725,13 +8754,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 162000,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 162000,
+     "precio": 49999,
      "hay": true
     }
    ]
