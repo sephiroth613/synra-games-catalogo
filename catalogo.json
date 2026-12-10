@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T21:23:31.088Z",
+ "generado": "2026-12-10T01:23:38.980Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -145,37 +145,6 @@
    ]
   },
   {
-   "id": 5635,
-   "titulo": "COMBO CRASHKOMBAT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 26000,
-   "hay": true,
-   "portada": "img/combo-5635.jpg",
-   "juegos": [
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 26000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6008,
    "titulo": "COMBO CRASHMORTA",
    "gancho": null,
@@ -212,43 +181,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6006,
-   "titulo": "COMBO MOTOGMORTACHILD",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 25000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "MotoGP22 PS4 & PS5",
-     "imagen": "img/motogp22-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 25000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 25000,
      "hay": true
     }
    ]
@@ -325,6 +257,74 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5635,
+   "titulo": "COMBO CRASHKOMBAT",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 26000,
+   "hay": true,
+   "portada": "img/combo-5635.jpg",
+   "juegos": [
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 26000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6006,
+   "titulo": "COMBO MOTOGMORTACHILD",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 24000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MotoGP22 PS4 & PS5",
+     "imagen": "img/motogp22-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 24000,
      "hay": true
     }
    ]
