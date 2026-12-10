@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T14:56:17.804Z",
+ "generado": "2026-12-10T15:01:37.914Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -373,7 +373,7 @@
    "titulo": "RESIDENT EVIL 7 biohazard",
    "gancho": null,
    "clase": "individual",
-   "desde": 49999,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -386,13 +386,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 49999,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 49999,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -1685,7 +1685,7 @@
    "titulo": "ASTRO BOT",
    "gancho": null,
    "clase": "individual",
-   "desde": 195000,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1698,13 +1698,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 195000,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 195000,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -3797,7 +3797,7 @@
    "titulo": "Devil May Cry 5 + Vergil",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3810,13 +3810,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -7644,7 +7644,7 @@
    "titulo": "RESIDENT EVIL 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7657,13 +7657,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -7673,7 +7673,7 @@
    "titulo": "RESIDENT EVIL 3",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7686,13 +7686,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -7847,7 +7847,7 @@
    "titulo": "Resident Evil Remake Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 195000,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7868,13 +7868,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 195000,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 195000,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8070,7 +8070,7 @@
    "titulo": "Resident Evil Village PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 100000,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8083,13 +8083,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 100000,
+     "precio": 38999,
      "hay": true
     }
    ]
