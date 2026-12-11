@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T18:54:19.457Z",
+ "generado": "2026-12-11T18:55:32.123Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -355,6 +355,59 @@
      "consola": "PS5",
      "rol": "",
      "precio": 36000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6127,
+   "titulo": "COMBO OPERATIVO + AVENTURA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 39999,
+   "hay": true,
+   "portada": "img/combo-6127.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts",
+     "imagen": "img/sniper-ghost-warrior-contracts.webp"
+    },
+    {
+     "titulo": "Dying Light - Essentials Edition",
+     "imagen": "img/dying-light-essentials-edition.webp"
+    },
+    {
+     "titulo": "Borderlands 3 Next Level Bundle PS4 & PS5",
+     "imagen": "img/borderlands-3-next-level-bundle-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 39999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 39999,
      "hay": true
     }
    ]
