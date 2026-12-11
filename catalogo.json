@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T20:32:05.033Z",
+ "generado": "2026-12-11T21:16:20.982Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -311,35 +311,6 @@
    ]
   },
   {
-   "id": 6133,
-   "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
-     "imagen": "img/call-of-duty-black-ops-7-cross-gen-bundle.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6116,
    "titulo": "COMBO CODMODERWWII",
    "gancho": null,
@@ -442,98 +413,11 @@
    ]
   },
   {
-   "id": 6134,
-   "titulo": "God of War Laufey™",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "God of War Laufey™",
-     "imagen": "img/god-of-war-laufey.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6135,
-   "titulo": "God of War Laufey™ Digital Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "God of War Laufey™ Digital Deluxe Edition",
-     "imagen": "img/god-of-war-laufey-digital-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6131,
-   "titulo": "Grand Theft Auto VI",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Grand Theft Auto VI",
-     "imagen": "img/grand-theft-auto-vi.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6060,
    "titulo": "Minecraft Dungeons",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -546,13 +430,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -649,7 +533,7 @@
    "titulo": "UFC® 6 Ultimate Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -662,13 +546,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -820,7 +704,7 @@
    "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -833,13 +717,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -849,7 +733,7 @@
    "titulo": "Call of Duty®: Infinite Warfare - Legacy Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -862,42 +746,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5875,
-   "titulo": "Call of Duty®: Modern Warfare® 4",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 4",
-     "imagen": "img/call-of-duty-modern-warfare-4.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -969,7 +824,7 @@
    "titulo": "Dead Cells (PS4® & PS5®)",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -982,13 +837,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -1031,40 +886,11 @@
    ]
   },
   {
-   "id": 5779,
-   "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
-     "imagen": "img/dragon-ball-fighterz-fighterz-edition-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5954,
    "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1077,71 +903,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5761,
-   "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
-     "imagen": "img/ea-sports-fc-27-standard-edition-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5777,
-   "titulo": "Marvel’s Wolverine",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Marvel’s Wolverine",
-     "imagen": "img/marvel-s-wolverine.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -1151,7 +919,7 @@
    "titulo": "Metal Gear Solid V: The Definitive Experience",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1164,13 +932,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -1180,7 +948,7 @@
    "titulo": "Sackboy: A Big Adventure Digital Deluxe Edition PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1193,13 +961,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -1267,7 +1035,7 @@
    "titulo": "Teenage Mutant Ninja Turtles: Shredder's Revenge",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1280,13 +1048,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -1296,7 +1064,7 @@
    "titulo": "The Binding of Isaac: Rebirth",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1309,13 +1077,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -1481,7 +1249,7 @@
    "titulo": "007 First Light",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1494,13 +1262,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -1510,7 +1278,7 @@
    "titulo": "7 Days to Die - Console Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1523,13 +1291,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -1539,7 +1307,7 @@
    "titulo": "A Plague Tale: Requiem",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1552,13 +1320,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -1568,7 +1336,7 @@
    "titulo": "A Way Out",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1581,13 +1349,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -1597,7 +1365,7 @@
    "titulo": "Age of Empires II: Definitive Edition Premium Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1610,13 +1378,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -1626,7 +1394,7 @@
    "titulo": "Alan Wake 2 Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1639,13 +1407,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -1684,7 +1452,7 @@
    "titulo": "ARK: Survival Evolved",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1697,13 +1465,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -1775,40 +1543,11 @@
    ]
   },
   {
-   "id": 5615,
-   "titulo": "Assassin's Creed Shadows Digital Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Assassin's Creed Shadows Digital Deluxe Edition",
-     "imagen": "img/assassin-s-creed-shadows-digital-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5032,
    "titulo": "Assassin's Creed Triple Pack: Black Flag, Unity, Syndicate",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1829,13 +1568,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -1874,7 +1613,7 @@
    "titulo": "Assassin's Creed Valhalla - Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1887,13 +1626,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -1932,7 +1671,7 @@
    "titulo": "Assassin's Creed® Mirage",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1945,13 +1684,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -1990,7 +1729,7 @@
    "titulo": "Assassin's Creed® Rogue Remastered",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2003,13 +1742,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -2019,7 +1758,7 @@
    "titulo": "Assassin’s Creed® The Ezio Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2032,13 +1771,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2048,7 +1787,7 @@
    "titulo": "ASTRO BOT",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2061,13 +1800,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -2077,7 +1816,7 @@
    "titulo": "ASTRO BOT Rescue Mission™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2090,13 +1829,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2135,7 +1874,7 @@
    "titulo": "Batman: Arkham Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2156,13 +1895,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -2172,7 +1911,7 @@
    "titulo": "Batman: Arkham Knight",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2185,13 +1924,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2201,7 +1940,7 @@
    "titulo": "Batman: Return to Arkham - Arkham Asylum",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2214,13 +1953,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2230,7 +1969,7 @@
    "titulo": "Batman: Return to Arkham - Arkham City",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2243,13 +1982,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2259,7 +1998,7 @@
    "titulo": "Batman™: Arkham Knight",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2272,13 +2011,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2288,7 +2027,7 @@
    "titulo": "Battlefield 4™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2301,13 +2040,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2317,7 +2056,7 @@
    "titulo": "Battlefield™ 1",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2330,13 +2069,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2375,7 +2114,7 @@
    "titulo": "Battlefield™ V",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2388,13 +2127,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2404,7 +2143,7 @@
    "titulo": "Bayonetta",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2417,13 +2156,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -2433,7 +2172,7 @@
    "titulo": "BeamNG.drive",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2446,13 +2185,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2462,7 +2201,7 @@
    "titulo": "BEYOND: Two Souls™",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2475,13 +2214,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2491,7 +2230,7 @@
    "titulo": "BioShock: The Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2512,13 +2251,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2586,7 +2325,7 @@
    "titulo": "Bluey: The Videogame",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2599,13 +2338,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -2673,7 +2412,7 @@
    "titulo": "Bulletstorm: Full Clip Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2686,13 +2425,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -2702,7 +2441,7 @@
    "titulo": "Bully (Canis Canem Edit)",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2715,13 +2454,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2760,7 +2499,7 @@
    "titulo": "Bus Driving Simulator : EVO",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2773,13 +2512,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2789,7 +2528,7 @@
    "titulo": "Call of Duty®: Advanced Warfare Gold Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2802,13 +2541,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2818,7 +2557,7 @@
    "titulo": "Call of Duty®: Black Ops",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2831,13 +2570,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2847,7 +2586,7 @@
    "titulo": "Call of Duty®: Black Ops 6 - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2860,13 +2599,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -2876,7 +2615,7 @@
    "titulo": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2889,13 +2628,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -2905,7 +2644,7 @@
    "titulo": "Call of Duty®: Black Ops Cold War - Standard Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2918,13 +2657,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -2934,7 +2673,7 @@
    "titulo": "Call of Duty®: Black Ops II",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2947,13 +2686,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -2963,7 +2702,7 @@
    "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2976,13 +2715,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -2992,7 +2731,7 @@
    "titulo": "Call of Duty®: Ghosts Gold Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3005,13 +2744,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -3021,7 +2760,7 @@
    "titulo": "Call of Duty®: Modern Warfare®",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3034,13 +2773,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -3079,7 +2818,7 @@
    "titulo": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3092,13 +2831,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -3108,7 +2847,7 @@
    "titulo": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3121,13 +2860,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -3224,7 +2963,7 @@
    "titulo": "Captain Tsubasa: Rise of New Champions – Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3237,13 +2976,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -3253,7 +2992,7 @@
    "titulo": "Castlevania: Belmont's Curse",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3266,13 +3005,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -3282,7 +3021,7 @@
    "titulo": "Cat Quest III",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3295,13 +3034,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -3311,7 +3050,7 @@
    "titulo": "Cat Quest: The Fur-tastic Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3332,13 +3071,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -3348,7 +3087,7 @@
    "titulo": "Chernobylite Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3361,13 +3100,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -3523,7 +3262,7 @@
    "titulo": "CONTROL Ultimate Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3536,13 +3275,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -3589,7 +3328,7 @@
    "titulo": "Crash Bandicoot™ 4: It’s About Time",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3602,13 +3341,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -3618,7 +3357,7 @@
    "titulo": "Crash Bandicoot™ N. Sane Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3631,13 +3370,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -3684,7 +3423,7 @@
    "titulo": "Crash™ Team Racing Nitro-Fueled",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3697,13 +3436,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -3713,7 +3452,7 @@
    "titulo": "Crash™ Team Racing Nitro-Fueled - Nitros Oxide Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3726,13 +3465,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -3775,7 +3514,7 @@
    "titulo": "Crysis Remastered Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3796,13 +3535,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -3841,7 +3580,7 @@
    "titulo": "Cyberpunk 2077: Ultimate Edition (PS5)",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3854,13 +3593,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -3870,7 +3609,7 @@
    "titulo": "Darksiders 3",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3883,13 +3622,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -3899,7 +3638,7 @@
    "titulo": "Days Gone™",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3912,13 +3651,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -3957,7 +3696,7 @@
    "titulo": "Dead Island 2 Ultimate Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3970,13 +3709,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -3986,7 +3725,7 @@
    "titulo": "Dead Island Definitive Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3999,13 +3738,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4015,7 +3754,7 @@
    "titulo": "Dead Space",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4028,13 +3767,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -4073,7 +3812,7 @@
    "titulo": "Demon's Souls",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4086,13 +3825,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4102,7 +3841,7 @@
    "titulo": "Deus Ex: Mankind Divided",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4115,13 +3854,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4131,7 +3870,7 @@
    "titulo": "Devil May Cry 4 Special Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4144,13 +3883,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -4247,7 +3986,7 @@
    "titulo": "Devil May Cry HD Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4260,13 +3999,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4276,7 +4015,7 @@
    "titulo": "Diablo® IV - Standard Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4289,13 +4028,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -4305,7 +4044,7 @@
    "titulo": "Disney/Pixar Toy Story 3 Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4318,13 +4057,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4363,7 +4102,7 @@
    "titulo": "DOOM: The Dark Ages Premium Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4376,13 +4115,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -4392,7 +4131,7 @@
    "titulo": "DRAGON BALL FighterZ PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4405,13 +4144,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -4421,7 +4160,7 @@
    "titulo": "Dragon Ball Xenoverse 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4434,13 +4173,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4450,7 +4189,7 @@
    "titulo": "DRAGON BALL: Sparking! ZERO",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4463,13 +4202,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -4537,7 +4276,7 @@
    "titulo": "Dying Light 2 Stay Human PS4&PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4550,13 +4289,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -4566,7 +4305,7 @@
    "titulo": "Dying Light Definitive Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4579,13 +4318,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4595,7 +4334,7 @@
    "titulo": "EA SPORTS FC™ 26 Standard Edition PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4608,13 +4347,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -4624,7 +4363,7 @@
    "titulo": "ELDEN RING PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4637,13 +4376,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4682,7 +4421,7 @@
    "titulo": "F1® 25",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4695,13 +4434,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -4711,7 +4450,7 @@
    "titulo": "Fallout 4",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4724,13 +4463,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4769,7 +4508,7 @@
    "titulo": "Far Cry 5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4782,13 +4521,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -4831,7 +4570,7 @@
    "titulo": "FARCRY 3 Classic Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4844,13 +4583,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -4860,7 +4599,7 @@
    "titulo": "FARCRY 6 Game of the Year Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4873,13 +4612,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -4889,7 +4628,7 @@
    "titulo": "Farm Manager 2022",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4902,13 +4641,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4918,7 +4657,7 @@
    "titulo": "FINAL FANTASY XIV Online - Starter Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4931,13 +4670,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -4976,7 +4715,7 @@
    "titulo": "FOR HONOR",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4989,13 +4728,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5005,7 +4744,7 @@
    "titulo": "Gang Beasts",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5018,13 +4757,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -5034,7 +4773,7 @@
    "titulo": "Gears of War: Reloaded",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5047,13 +4786,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -5092,7 +4831,7 @@
    "titulo": "Ghost of Tsushima: Legends",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5105,13 +4844,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5121,7 +4860,7 @@
    "titulo": "God of War Ragnarök",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5134,13 +4873,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -5150,7 +4889,7 @@
    "titulo": "God of War® III Remastered",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5163,13 +4902,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5179,7 +4918,7 @@
    "titulo": "God of War™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5192,13 +4931,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5208,7 +4947,7 @@
    "titulo": "God of War™ Digital Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5221,42 +4960,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5011,
-   "titulo": "Gotham Knights",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Gotham Knights",
-     "imagen": "img/gotham-knights.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5266,7 +4976,7 @@
    "titulo": "Gran Turismo™ 7",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5279,13 +4989,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5295,7 +5005,7 @@
    "titulo": "Grand Theft Auto V (PS4™ & PS5™)",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5308,13 +5018,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -5324,7 +5034,7 @@
    "titulo": "GRID Legends Deluxe Edition PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5337,13 +5047,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5382,7 +5092,7 @@
    "titulo": "Halo: Campaign Evolved",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5395,13 +5105,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -5411,7 +5121,7 @@
    "titulo": "HITMAN World of Assassination Part One",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5424,13 +5134,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -5440,7 +5150,7 @@
    "titulo": "Hogwarts Legacy PS4 Version",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5453,42 +5163,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5089,
-   "titulo": "Hogwarts Legacy PS5 Version",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Hogwarts Legacy PS5 Version",
-     "imagen": "img/hogwarts-legacy-ps5-version.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -5498,7 +5179,7 @@
    "titulo": "Hollow Knight: Silksong",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5511,13 +5192,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5527,7 +5208,7 @@
    "titulo": "Horizon Forbidden West™",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5540,13 +5221,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -5556,7 +5237,7 @@
    "titulo": "Horizon Zero Dawn™ Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5569,13 +5250,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -5585,7 +5266,7 @@
    "titulo": "HOT WHEELS UNLEASHED™",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5598,13 +5279,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5614,7 +5295,7 @@
    "titulo": "https://store.playstation.com/en-tr/product/EP0001-PPSA01874_00-FC6EDGOTY0000000",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5627,13 +5308,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5643,7 +5324,7 @@
    "titulo": "Human: Fall Flat PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5656,13 +5337,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -5672,7 +5353,7 @@
    "titulo": "Ice Age: Scrat's Nutty Adventure",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5685,13 +5366,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5701,7 +5382,7 @@
    "titulo": "inFAMOUS Second Son™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5714,13 +5395,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5730,7 +5411,7 @@
    "titulo": "Injustice™ 2 - Standard Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5743,13 +5424,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -5759,7 +5440,7 @@
    "titulo": "Insurgency: Sandstorm [PS4 & PS5]",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5772,13 +5453,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5788,7 +5469,7 @@
    "titulo": "It Takes Two PS4™ & PS5™",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5801,13 +5482,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5817,7 +5498,7 @@
    "titulo": "Jumanji: The Video Game",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5830,13 +5511,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5875,7 +5556,7 @@
    "titulo": "KILLZONE™ SHADOW FALL",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5888,13 +5569,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5904,7 +5585,7 @@
    "titulo": "Kingdom Come: Deliverance",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5917,13 +5598,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -5933,7 +5614,7 @@
    "titulo": "LEGO Star Wars II: The Original Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5946,13 +5627,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -5962,7 +5643,7 @@
    "titulo": "LEGO® Batman™ 3: Beyond Gotham",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5975,13 +5656,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -5991,7 +5672,7 @@
    "titulo": "LEGO® Harry Potter™ Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6008,13 +5689,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -6024,7 +5705,7 @@
    "titulo": "LEGO® Marvel Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6045,13 +5726,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6090,7 +5771,7 @@
    "titulo": "LEGO® Marvel's Avengers",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6103,13 +5784,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -6148,7 +5829,7 @@
    "titulo": "LEGO® Star Wars™: The Force Awakens",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6161,13 +5842,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6177,7 +5858,7 @@
    "titulo": "LEGO® Star Wars™: The Skywalker Saga PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6190,13 +5871,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6206,7 +5887,7 @@
    "titulo": "Little Nightmares Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6219,13 +5900,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -6235,7 +5916,7 @@
    "titulo": "Little Nightmares I & II Bundle PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6252,13 +5933,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6268,7 +5949,7 @@
    "titulo": "Mad Max",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6281,13 +5962,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6392,7 +6073,7 @@
    "titulo": "MARVEL Tōkon: Fighting Souls",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6405,13 +6086,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -6421,7 +6102,7 @@
    "titulo": "MARVEL vs. CAPCOM Fighting Collection: Arcade Classics",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6434,13 +6115,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -6450,7 +6131,7 @@
    "titulo": "Marvel's Guardians of the Galaxy PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6463,13 +6144,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6479,7 +6160,7 @@
    "titulo": "Marvel’s Spider-Man 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6492,13 +6173,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -6566,7 +6247,7 @@
    "titulo": "Marvel's Spider-Man: Miles Morales Ultimate Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6579,13 +6260,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6595,7 +6276,7 @@
    "titulo": "Mass Effect™: Andromeda – Standard Recruit Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6608,13 +6289,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6653,7 +6334,7 @@
    "titulo": "METAL SLUG XX",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6666,13 +6347,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6711,7 +6392,7 @@
    "titulo": "Metro Saga Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6732,13 +6413,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6748,7 +6429,7 @@
    "titulo": "Middle-earth™: Shadow of Mordor™",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6761,13 +6442,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -6777,7 +6458,7 @@
    "titulo": "Middle-earth™: Shadow of War™",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6790,13 +6471,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -6839,7 +6520,7 @@
    "titulo": "Minecraft",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6852,13 +6533,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -6868,7 +6549,7 @@
    "titulo": "Minecraft Dungeons II Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6881,13 +6562,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -6926,7 +6607,7 @@
    "titulo": "MLB® The Show™ 24 PS4™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6939,13 +6620,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -6955,7 +6636,7 @@
    "titulo": "MLB® The Show™ 26",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -6968,13 +6649,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -6984,7 +6665,7 @@
    "titulo": "Monster Hunter Rise + Sunbreak Deluxe",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7001,13 +6682,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -7137,7 +6818,7 @@
    "titulo": "Mortal Kombat XL",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7150,13 +6831,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -7166,7 +6847,7 @@
    "titulo": "Mortal Kombat™ 1",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7179,13 +6860,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -7195,7 +6876,7 @@
    "titulo": "MotoGP™19",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7208,13 +6889,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -7311,7 +6992,7 @@
    "titulo": "MXGP 2021 - The Official Motocross Videogame",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7324,13 +7005,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -7369,7 +7050,7 @@
    "titulo": "NARUTO SHIPPUDEN: Ultimate Ninja STORM 4 Road to Boruto",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7382,13 +7063,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -7398,7 +7079,7 @@
    "titulo": "NARUTO SHIPPUDEN: Ultimate Ninja STORM Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7411,13 +7092,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7427,7 +7108,7 @@
    "titulo": "NBA 2K26 for PS5®",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7440,13 +7121,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -7456,7 +7137,7 @@
    "titulo": "Need for Speed™",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7469,13 +7150,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -7539,48 +7220,11 @@
    ]
   },
   {
-   "id": 5618,
-   "titulo": "Need for Speed™ Ultimate Bundle",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 341999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Need for Speed Rivals",
-     "imagen": "img/need-for-speed-rivals.webp"
-    },
-    {
-     "titulo": "Need for Speed",
-     "imagen": "img/need-for-speed.webp"
-    },
-    {
-     "titulo": "Need for Speed Payback",
-     "imagen": "img/need-for-speed-payback.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 341999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 341999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 4956,
    "titulo": "Need for Speed™ Unbound",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7593,13 +7237,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7638,7 +7282,7 @@
    "titulo": "No Man's Sky PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7651,13 +7295,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7667,7 +7311,7 @@
    "titulo": "One Piece Burning Blood",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7680,13 +7324,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7696,7 +7340,7 @@
    "titulo": "ONE PIECE ODYSSEY PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7709,13 +7353,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7725,7 +7369,7 @@
    "titulo": "Overcooked",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7738,13 +7382,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -7754,7 +7398,7 @@
    "titulo": "Overcooked! 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7767,13 +7411,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -7783,7 +7427,7 @@
    "titulo": "Palworld",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7796,13 +7440,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -7812,7 +7456,7 @@
    "titulo": "Persona 5 Royal",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7825,13 +7469,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -7841,7 +7485,7 @@
    "titulo": "Plants vs. Zombies™ Garden Warfare 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7854,13 +7498,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -7870,7 +7514,7 @@
    "titulo": "Plants vs. Zombies™: Replanted",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7883,13 +7527,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -7928,7 +7572,7 @@
    "titulo": "Prey",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7941,13 +7585,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8044,7 +7688,7 @@
    "titulo": "Red Dead Redemption 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8057,13 +7701,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -8073,7 +7717,7 @@
    "titulo": "Resident Evil 0",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8086,13 +7730,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8160,7 +7804,7 @@
    "titulo": "Resident Evil 4 Gold Edition PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8173,13 +7817,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8218,7 +7862,7 @@
    "titulo": "Resident evil 5",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8231,13 +7875,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8247,7 +7891,7 @@
    "titulo": "Resident Evil 6",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8260,13 +7904,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8276,7 +7920,7 @@
    "titulo": "RESIDENT EVIL 7 biohazard Gold Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8289,13 +7933,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8305,7 +7949,7 @@
    "titulo": "Resident Evil Remake Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8326,13 +7970,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8342,7 +7986,7 @@
    "titulo": "Resident Evil Requiem",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8355,42 +7999,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5082,
-   "titulo": "Resident Evil Requiem Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Resident Evil Requiem Deluxe Edition",
-     "imagen": "img/resident-evil-requiem-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8400,7 +8015,7 @@
    "titulo": "RESIDENT EVIL REVELATIONS",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8413,13 +8028,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8429,7 +8044,7 @@
    "titulo": "Resident Evil Revelations 1 & 2 Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8446,13 +8061,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8462,7 +8077,7 @@
    "titulo": "Resident Evil Revelations 2 Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8475,13 +8090,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8491,7 +8106,7 @@
    "titulo": "Resident Evil Triple Pack",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8512,13 +8127,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8528,7 +8143,7 @@
    "titulo": "Resident Evil Üçlü Paket",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8541,13 +8156,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8615,7 +8230,7 @@
    "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8628,13 +8243,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8644,7 +8259,7 @@
    "titulo": "S.T.A.L.K.E.R.: Legends of the Zone Trilogy PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8657,13 +8272,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8673,7 +8288,7 @@
    "titulo": "Saints Row PS4&PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8686,13 +8301,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8702,7 +8317,7 @@
    "titulo": "Shadow of the Tomb Raider Definitive Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8715,13 +8330,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -8731,7 +8346,7 @@
    "titulo": "Sifu",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8744,13 +8359,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -8760,7 +8375,7 @@
    "titulo": "SKATE CITY",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8773,13 +8388,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8789,7 +8404,7 @@
    "titulo": "Skul: The Hero Slayer",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8802,13 +8417,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -8818,7 +8433,7 @@
    "titulo": "Sniper Elite 5 Deluxe Edition PS4™ & PS5™",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8831,13 +8446,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -8847,7 +8462,7 @@
    "titulo": "Sniper Ghost Warrior 3 Season Pass Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8860,13 +8475,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -8905,7 +8520,7 @@
    "titulo": "Sniper Ghost Warrior Contracts 1 & 2 Double Pack",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8922,13 +8537,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -8938,7 +8553,7 @@
    "titulo": "Sniper Ghost Warrior Contracts 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8951,13 +8566,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9054,7 +8669,7 @@
    "titulo": "SONIC FORCES™",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9067,13 +8682,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -9083,7 +8698,7 @@
    "titulo": "Sonic Racing: CrossWorlds PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9096,13 +8711,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -9112,7 +8727,7 @@
    "titulo": "SONIC SUPERSTARS",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9125,13 +8740,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -9170,7 +8785,7 @@
    "titulo": "SONIC X SHADOW GENERATIONS PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9183,13 +8798,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -9199,7 +8814,7 @@
    "titulo": "SOULCALIBUR Ⅵ",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9212,13 +8827,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -9228,7 +8843,7 @@
    "titulo": "Spyro™ Reignited Trilogy",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9241,13 +8856,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -9257,7 +8872,7 @@
    "titulo": "STAR WARS Jedi: Survivor™",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9270,13 +8885,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -9286,7 +8901,7 @@
    "titulo": "STAR WARS: Galactic Racer™",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9299,13 +8914,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9373,7 +8988,7 @@
    "titulo": "Street Fighter 30th Anniversary Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9386,13 +9001,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9402,7 +9017,7 @@
    "titulo": "Street Fighter™ 6",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9415,13 +9030,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -9431,7 +9046,7 @@
    "titulo": "Suicide Squad: Kill the Justice League",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9444,13 +9059,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -9460,7 +9075,7 @@
    "titulo": "TEKKEN 7",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9473,42 +9088,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5621,
-   "titulo": "TEKKEN 7 - Originals Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "TEKKEN 7 - Originals Edition",
-     "imagen": "img/tekken-7-originals-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9518,7 +9104,7 @@
    "titulo": "TEKKEN 8",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9531,13 +9117,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -9547,7 +9133,7 @@
    "titulo": "Terraria – PlayStation®4 Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9560,13 +9146,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -9576,7 +9162,7 @@
    "titulo": "The Crew Motorfest",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9589,13 +9175,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -9605,7 +9191,7 @@
    "titulo": "The Elder Scrolls V: Skyrim Special Edition - PS5 & PS4",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9618,13 +9204,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9634,7 +9220,7 @@
    "titulo": "The Forest",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9647,13 +9233,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -9700,7 +9286,7 @@
    "titulo": "The Last of Us Part II",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9713,13 +9299,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -9729,7 +9315,7 @@
    "titulo": "The Last of Us™ Part II Remastered",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9742,13 +9328,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -9758,7 +9344,7 @@
    "titulo": "The Last of Us™ Remastered",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9771,13 +9357,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -9787,7 +9373,7 @@
    "titulo": "The Outlast Trials",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9800,13 +9386,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -9816,7 +9402,7 @@
    "titulo": "The Persona Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9837,13 +9423,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -9853,7 +9439,7 @@
    "titulo": "The Smurfs - Dreams PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9866,13 +9452,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -9882,7 +9468,7 @@
    "titulo": "The Ultimate Sonic Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9903,13 +9489,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
@@ -9919,7 +9505,7 @@
    "titulo": "The Witcher 3: Wild Hunt – Complete Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9932,13 +9518,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -9948,7 +9534,7 @@
    "titulo": "Titanfall™ 2: Ultimate Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9961,13 +9547,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10006,7 +9592,7 @@
    "titulo": "Tom Clancy's Ghost Recon Wildlands",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10019,13 +9605,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -10122,7 +9708,7 @@
    "titulo": "Tomb Raider I-VI Remastered",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10135,13 +9721,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -10151,7 +9737,7 @@
    "titulo": "Tomb Raider: Definitive Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10164,13 +9750,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -10217,7 +9803,7 @@
    "titulo": "Truck Driver",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10230,13 +9816,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10246,7 +9832,7 @@
    "titulo": "Truck Driver: The American Dream",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10259,13 +9845,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -10275,7 +9861,7 @@
    "titulo": "Truck Simulator 25: Euro Driver",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10288,13 +9874,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10304,7 +9890,7 @@
    "titulo": "TRUCK SIMULATOR US DRIVER",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10317,13 +9903,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -10333,7 +9919,7 @@
    "titulo": "TT Isle Of Man 3 - Racing Fan Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 171999,
+   "desde": 162000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10346,13 +9932,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 171999,
+     "precio": 162000,
      "hay": true
     }
    ]
@@ -10362,7 +9948,7 @@
    "titulo": "TT Isle of Man: Ride on the Edge",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10375,13 +9961,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10391,7 +9977,7 @@
    "titulo": "TT Isle of Man: Ride on the Edge 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10404,13 +9990,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10420,7 +10006,7 @@
    "titulo": "ULTIMATE MARVEL VS. CAPCOM 3",
    "gancho": null,
    "clase": "individual",
-   "desde": 70999,
+   "desde": 65999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10433,13 +10019,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 70999,
+     "precio": 65999,
      "hay": true
     }
    ]
@@ -10449,7 +10035,7 @@
    "titulo": "Ultra Street Fighter™ IV",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10462,13 +10048,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10511,7 +10097,7 @@
    "titulo": "Uncharted™: The Nathan Drake Collection",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10524,13 +10110,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10540,7 +10126,7 @@
    "titulo": "Unravel",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10553,13 +10139,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10660,7 +10246,7 @@
    "titulo": "Watch Dogs®2",
    "gancho": null,
    "clase": "individual",
-   "desde": 139999,
+   "desde": 130000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10673,13 +10259,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 139999,
+     "precio": 130000,
      "hay": true
     }
    ]
@@ -10689,7 +10275,7 @@
    "titulo": "Wobbly Life",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10702,13 +10288,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10718,7 +10304,7 @@
    "titulo": "Wolfenstein: The New Order",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10731,13 +10317,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10747,7 +10333,7 @@
    "titulo": "Worms™ Battlegrounds",
    "gancho": null,
    "clase": "individual",
-   "desde": 104999,
+   "desde": 100000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10760,13 +10346,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 104999,
+     "precio": 100000,
      "hay": true
     }
    ]
@@ -10776,7 +10362,7 @@
    "titulo": "WRC 7 FIA World Rally Championship",
    "gancho": null,
    "clase": "individual",
-   "desde": 53999,
+   "desde": 49999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10789,13 +10375,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 53999,
+     "precio": 49999,
      "hay": true
     }
    ]
@@ -10805,7 +10391,7 @@
    "titulo": "WWE 2K25 Standard Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 205999,
+   "desde": 195000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -10818,13 +10404,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 205999,
+     "precio": 195000,
      "hay": true
     }
    ]
