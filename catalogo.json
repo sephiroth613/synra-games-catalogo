@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-11T20:26:27.115Z",
+ "generado": "2026-12-11T20:32:05.033Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -280,7 +280,7 @@
    "clase": "combo",
    "desde": 24000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6006.jpg",
    "juegos": [
     {
      "titulo": "MotoGP22 PS4 & PS5",
