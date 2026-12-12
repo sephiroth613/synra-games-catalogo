@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T01:35:09.610Z",
+ "generado": "2026-12-12T13:45:40.456Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -644,35 +644,6 @@
    ]
   },
   {
-   "id": 6042,
-   "titulo": "RESIDENT EVIL 7 biohazard",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "RESIDENT EVIL 7 biohazard",
-     "imagen": "img/resident-evil-7-biohazard.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6106,
    "titulo": "Stardew Valley",
    "gancho": null,
@@ -1228,6 +1199,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 70999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6042,
+   "titulo": "RESIDENT EVIL 7 biohazard",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "RESIDENT EVIL 7 biohazard",
+     "imagen": "img/resident-evil-7-biohazard.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
