@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-12T15:38:53.800Z",
+ "generado": "2026-12-12T15:44:53.504Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -202,7 +202,7 @@
    "titulo": "COMBO BATMANBURNOUT",
    "gancho": null,
    "clase": "combo",
-   "desde": 22000,
+   "desde": 23000,
    "hay": true,
    "portada": "img/combo-5960.jpg",
    "juegos": [
@@ -227,7 +227,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 22000,
+     "precio": 23000,
      "hay": true
     }
    ]
