@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T13:28:51.211Z",
+ "generado": "2026-12-13T20:46:40.513Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -228,41 +228,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5105,
-   "titulo": "COMBO BATTLCODMODER2",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 32000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "STAR WARS™ Battlefront™ Ultimate Edition",
-     "imagen": "img/star-wars-battlefront-ultimate-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 32000,
      "hay": true
     }
    ]
@@ -616,35 +581,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6060,
-   "titulo": "Minecraft Dungeons",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 70999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Minecraft Dungeons",
-     "imagen": "img/minecraft-dungeons.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 70999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 70999,
      "hay": true
     }
    ]
@@ -1082,35 +1018,6 @@
    ]
   },
   {
-   "id": 5761,
-   "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 273999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
-     "imagen": "img/ea-sports-fc-27-standard-edition-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5777,
    "titulo": "Marvel’s Wolverine",
    "gancho": null,
@@ -1151,6 +1058,35 @@
     {
      "titulo": "Metal Gear Solid V: The Definitive Experience",
      "imagen": "img/metal-gear-solid-v-the-definitive-experience.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 70999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 70999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6060,
+   "titulo": "Minecraft Dungeons",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 70999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Minecraft Dungeons",
+     "imagen": "img/minecraft-dungeons.webp"
     }
    ],
    "opciones": [
@@ -1367,6 +1303,41 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5105,
+   "titulo": "COMBO BATTLCODMODER2",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 32000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "STAR WARS™ Battlefront™ Ultimate Edition",
+     "imagen": "img/star-wars-battlefront-ultimate-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 32000,
      "hay": true
     }
    ]
@@ -4666,6 +4637,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 205999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5761,
+   "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 273999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "EA SPORTS FC™ 27 Standard Edition PS4 & PS5",
+     "imagen": "img/ea-sports-fc-27-standard-edition-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 273999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 273999,
      "hay": true
     }
    ]
