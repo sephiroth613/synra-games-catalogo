@@ -1,8 +1,61 @@
 {
- "generado": "2026-12-14T12:45:39.441Z",
+ "generado": "2026-12-14T15:21:43.529Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
+  {
+   "id": 6092,
+   "titulo": "COMBO CODMODERWARFA (2)",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": "img/combo-6092.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "STAR WARS Battlefront Ultimate Edition",
+     "imagen": "img/star-wars-battlefront-ultimate-edition.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Chronicles: China",
+     "imagen": "img/assassin-s-creed-chronicles-china.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Chronicles: India",
+     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Chronicles: Russia",
+     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    }
+   ]
+  },
   {
    "id": 5783,
    "titulo": "CRASH & KOMBAT PACK",
@@ -75,59 +128,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6092,
-   "titulo": "COMBO CODMODERWARFA (2)",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": "img/combo-6092.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "STAR WARS Battlefront Ultimate Edition",
-     "imagen": "img/star-wars-battlefront-ultimate-edition.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Chronicles: China",
-     "imagen": "img/assassin-s-creed-chronicles-china.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Chronicles: Russia",
-     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
      "hay": true
     }
    ]
