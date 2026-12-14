@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T21:05:18.388Z",
+ "generado": "2026-12-14T21:06:09.336Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -385,7 +385,7 @@
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
    "clase": "combo",
-   "desde": 30000,
+   "desde": 24000,
    "hay": true,
    "portada": "img/combo-6138.jpg",
    "juegos": [
@@ -426,13 +426,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 30000,
+     "precio": 24000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 30000,
+     "precio": 24000,
      "hay": true
     }
    ]
