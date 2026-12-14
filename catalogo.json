@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T17:13:29.981Z",
+ "generado": "2026-12-14T17:51:33.658Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -61,7 +61,7 @@
    "titulo": "CRASH & KOMBAT PACK",
    "gancho": null,
    "clase": "combo",
-   "desde": 22000,
+   "desde": 30000,
    "hay": true,
    "portada": "img/combo-5783.jpg",
    "juegos": [
@@ -86,7 +86,7 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 22000,
+     "precio": 30000,
      "hay": true
     }
    ]
@@ -344,7 +344,7 @@
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
    "clase": "combo",
-   "desde": 24000,
+   "desde": 30000,
    "hay": true,
    "portada": "img/combo-6138.jpg",
    "juegos": [
@@ -385,13 +385,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 24000,
+     "precio": 30000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 24000,
+     "precio": 30000,
      "hay": true
     }
    ]
