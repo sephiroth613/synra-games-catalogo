@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T21:17:26.011Z",
+ "generado": "2026-12-14T21:39:09.989Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -57,6 +57,41 @@
    ]
   },
   {
+   "id": 5782,
+   "titulo": "COMBO CRASHCODMODER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 34000,
+   "hay": true,
+   "portada": "img/combo-5782.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 34000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5783,
    "titulo": "CRASH & KOMBAT PACK",
    "gancho": null,
@@ -87,47 +122,6 @@
      "consola": "PS4",
      "rol": "",
      "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5782,
-   "titulo": "COMBO CRASHCODMODER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 34000,
-   "hay": true,
-   "portada": "img/combo-5782.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 34000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 34000,
      "hay": true
     }
    ]
