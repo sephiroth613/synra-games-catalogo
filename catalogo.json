@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T15:58:15.206Z",
+ "generado": "2026-12-15T17:52:34.698Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1475,7 +1475,7 @@
    "titulo": "COMBO CRASHKOMBAT",
    "gancho": null,
    "clase": "combo",
-   "desde": 26000,
+   "desde": 25000,
    "hay": true,
    "portada": "img/combo-5635.jpg",
    "juegos": [
@@ -1496,7 +1496,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 26000,
+     "precio": 25000,
      "hay": true
     }
    ]
