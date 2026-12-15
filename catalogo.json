@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T01:55:53.426Z",
+ "generado": "2026-12-15T12:52:46.627Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -9466,6 +9466,35 @@
     {
      "titulo": "Street Fighter 30th Anniversary Collection",
      "imagen": "img/street-fighter-30th-anniversary-collection.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 104999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 104999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 52,
+   "titulo": "Street Fighter V: Champion Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 104999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Street Champion",
+     "imagen": "img/street-champion.webp"
     }
    ],
    "opciones": [
