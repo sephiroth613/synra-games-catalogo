@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T00:54:09.846Z",
+ "generado": "2026-12-15T01:55:53.426Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -192,41 +192,6 @@
    ]
   },
   {
-   "id": 6166,
-   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 55000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Grand Theft Auto V (PS4 & PS5)",
-     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 55000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6138,
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
@@ -279,6 +244,47 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6166,
+   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 55000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Grand Theft Auto V (PS4 & PS5)",
+     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 55000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 55000,
      "hay": true
     }
    ]
