@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T17:52:34.698Z",
+ "generado": "2026-12-15T18:52:37.729Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -398,6 +398,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6186,
+   "titulo": "ACE COMBAT 8: WINGS OF THEVE",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 275999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "ACE COMBAT 8: WINGS OF THEVE",
+     "imagen": "img/ace-combat-8-wings-of-theve.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 275999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 275999,
      "hay": true
     }
    ]
