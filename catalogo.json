@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T18:52:37.729Z",
+ "generado": "2026-12-15T20:53:52.393Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -131,7 +131,7 @@
    "titulo": "COMBO CODMODERWARFA",
    "gancho": null,
    "clase": "combo",
-   "desde": 40000,
+   "desde": 38000,
    "hay": true,
    "portada": "img/combo-5971.jpg",
    "juegos": [
@@ -180,13 +180,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 40000,
+     "precio": 38000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 40000,
+     "precio": 38000,
      "hay": true
     }
    ]
