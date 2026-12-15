@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T14:39:01.038Z",
+ "generado": "2026-12-15T14:52:36.554Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -534,6 +534,35 @@
    ]
   },
   {
+   "id": 6180,
+   "titulo": "FARCRY 6 Deluxe Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 69999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "FARCRY 6 Deluxe Edition",
+     "imagen": "img/farcry-6-deluxe-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 69999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 69999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6134,
    "titulo": "God of War Laufey™",
    "gancho": null,
@@ -645,6 +674,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6181,
+   "titulo": "Subnautica PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 104999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Subnautica PS4 & PS5",
+     "imagen": "img/subnautica-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 104999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 104999,
      "hay": true
     }
    ]
