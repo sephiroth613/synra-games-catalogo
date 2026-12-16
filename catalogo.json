@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:03:42.879Z",
+ "generado": "2026-12-16T17:05:11.170Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -774,6 +774,55 @@
      "consola": "PS5",
      "rol": "",
      "precio": 104999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6200,
+   "titulo": "Tomb Raider + Unravel Yarny Bundle",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 24000,
+   "hay": true,
+   "portada": "img/combo-6200.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Assassin’s Creed Chronicles: India",
+     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 24000,
      "hay": true
     }
    ]
