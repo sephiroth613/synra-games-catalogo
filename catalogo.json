@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T16:55:56.104Z",
+ "generado": "2026-12-16T16:56:22.769Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -493,55 +493,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 273999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6116,
-   "titulo": "COMBO CODMODERWWII",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 36000,
-   "hay": true,
-   "portada": "img/combo-6116.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty: Vanguard - Standard Edition",
-     "imagen": "img/call-of-duty-vanguard-standard-edition.webp"
-    },
-    {
-     "titulo": "Dying Light - Essentials Edition",
-     "imagen": "img/dying-light-essentials-edition.webp"
-    },
-    {
-     "titulo": "STAR WARS™ Battlefront™ II",
-     "imagen": "img/star-wars-battlefront-ii.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 36000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 36000,
      "hay": true
     }
    ]
