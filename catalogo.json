@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T00:34:30.314Z",
+ "generado": "2026-12-16T00:52:49.943Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -192,41 +192,6 @@
    ]
   },
   {
-   "id": 6008,
-   "titulo": "COMBO CRASHMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": "img/combo-6008.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Spyro Reignited Trilogy",
-     "imagen": "img/spyro-reignited-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6138,
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
@@ -348,6 +313,41 @@
     {
      "titulo": "Batman: Arkham City",
      "imagen": "img/batman-arkham-city.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6008,
+   "titulo": "COMBO CRASHMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6008.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": "img/spyro-reignited-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
     }
    ],
    "opciones": [
