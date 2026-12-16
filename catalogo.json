@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T17:02:40.927Z",
+ "generado": "2026-12-16T17:03:42.879Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -563,6 +563,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 70999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6199,
+   "titulo": "Ghost Recon Breakpoint Deluxe Edition + Sniper Ghost Warrior Contracts + Sniper",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": "img/combo-6199.jpg",
+   "juegos": [
+    {
+     "titulo": "Tom Clancy's Ghost Recon Breakpoint Deluxe Edition",
+     "imagen": "img/tom-clancy-s-ghost-recon-breakpoint-deluxe-edition.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts",
+     "imagen": "img/sniper-ghost-warrior-contracts.webp"
+    },
+    {
+     "titulo": "Sniper Elite 4",
+     "imagen": "img/sniper-elite-4.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
      "hay": true
     }
    ]
