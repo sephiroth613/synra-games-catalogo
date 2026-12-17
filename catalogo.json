@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T12:32:43.440Z",
+ "generado": "2026-12-17T18:04:23.416Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -721,35 +721,6 @@
    ]
   },
   {
-   "id": 6106,
-   "titulo": "Stardew Valley",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Stardew Valley",
-     "imagen": "img/stardew-valley.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6181,
    "titulo": "Subnautica PS4 & PS5",
    "gancho": null,
@@ -996,39 +967,6 @@
    ]
   },
   {
-   "id": 5785,
-   "titulo": "Crash Bandicoot™ Bundle - N. Sane Trilogy + CTR Nitro-Fueled",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5952,
    "titulo": "Dead Cells (PS4® & PS5®)",
    "gancho": null,
@@ -1095,35 +1033,6 @@
    ]
   },
   {
-   "id": 5779,
-   "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 272999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
-     "imagen": "img/dragon-ball-fighterz-fighterz-edition-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 272999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 272999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5954,
    "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
    "gancho": null,
@@ -1148,35 +1057,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 339999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5777,
-   "titulo": "Marvel’s Wolverine",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 272999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Marvel’s Wolverine",
-     "imagen": "img/marvel-s-wolverine.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 272999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 272999,
      "hay": true
     }
    ]
@@ -1380,6 +1260,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6106,
+   "titulo": "Stardew Valley",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Stardew Valley",
+     "imagen": "img/stardew-valley.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -3771,6 +3680,39 @@
    ]
   },
   {
+   "id": 5785,
+   "titulo": "Crash Bandicoot™ Bundle - N. Sane Trilogy + CTR Nitro-Fueled",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5013,
    "titulo": "Crash Bandicoot™ N. Sane Trilogy",
    "gancho": null,
@@ -4540,6 +4482,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 171999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5779,
+   "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 272999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "DRAGON BALL FighterZ - FighterZ Edition PS4 & PS5",
+     "imagen": "img/dragon-ball-fighterz-fighterz-edition-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 272999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 272999,
      "hay": true
     }
    ]
@@ -6772,6 +6743,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 53999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5777,
+   "titulo": "Marvel’s Wolverine",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 272999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Marvel’s Wolverine",
+     "imagen": "img/marvel-s-wolverine.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 272999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 272999,
      "hay": true
     }
    ]
