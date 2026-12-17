@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T00:35:21.902Z",
+ "generado": "2026-12-17T01:35:21.484Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -407,7 +407,7 @@
    "titulo": "COMBO MOTOGMORTACHILD",
    "gancho": null,
    "clase": "combo",
-   "desde": 24000,
+   "desde": 23000,
    "hay": true,
    "portada": "img/combo-6006.jpg",
    "juegos": [
@@ -428,13 +428,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 24000,
+     "precio": 23000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 24000,
+     "precio": 23000,
      "hay": true
     }
    ]
