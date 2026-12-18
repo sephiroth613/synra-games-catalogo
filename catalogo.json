@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T18:58:53.788Z",
+ "generado": "2026-12-18T19:08:49.942Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -521,6 +521,10 @@
     {
      "titulo": "Dead Island 2",
      "imagen": "img/dead-island-2.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
     }
    ],
    "opciones": [
