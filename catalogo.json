@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T19:11:26.904Z",
+ "generado": "2026-12-18T19:20:01.247Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -249,6 +249,51 @@
    ]
   },
   {
+   "id": 6198,
+   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": "img/combo-6198.jpg",
+   "juegos": [
+    {
+     "titulo": "Far Cry 5",
+     "imagen": "img/far-cry-5.webp"
+    },
+    {
+     "titulo": "Far Cry New Dawn",
+     "imagen": "img/far-cry-new-dawn.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
+     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
+    },
+    {
+     "titulo": "Dead Island 2",
+     "imagen": "img/dead-island-2.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6166,
    "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
    "gancho": null,
@@ -493,51 +538,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 268999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6198,
-   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 40000,
-   "hay": true,
-   "portada": "img/combo-6198.jpg",
-   "juegos": [
-    {
-     "titulo": "Far Cry 5",
-     "imagen": "img/far-cry-5.webp"
-    },
-    {
-     "titulo": "Far Cry New Dawn",
-     "imagen": "img/far-cry-new-dawn.webp"
-    },
-    {
-     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
-     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
-    },
-    {
-     "titulo": "Dead Island 2",
-     "imagen": "img/dead-island-2.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 40000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 40000,
      "hay": true
     }
    ]
