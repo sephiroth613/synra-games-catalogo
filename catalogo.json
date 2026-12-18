@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T14:27:49.408Z",
+ "generado": "2026-12-18T16:55:55.510Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -851,35 +851,6 @@
    ]
   },
   {
-   "id": 5808,
-   "titulo": "Black Desert : Standard Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Black Desert : Standard Edition",
-     "imagen": "img/black-desert-standard-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5957,
    "titulo": "Call of Duty®: Infinite Warfare - Digital Deluxe",
    "gancho": null,
@@ -1086,35 +1057,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 334999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5811,
-   "titulo": "Metal Gear Solid V: The Definitive Experience",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 68999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Metal Gear Solid V: The Definitive Experience",
-     "imagen": "img/metal-gear-solid-v-the-definitive-experience.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 68999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 68999,
      "hay": true
     }
    ]
@@ -1352,40 +1294,11 @@
    ]
   },
   {
-   "id": 5809,
-   "titulo": "The Binding of Isaac: Rebirth",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 52999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "The Binding of Isaac: Rebirth",
-     "imagen": "img/the-binding-of-isaac-rebirth.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 52999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 52999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5105,
    "titulo": "COMBO BATTLCODMODER2",
    "gancho": null,
    "clase": "combo",
-   "desde": 32000,
+   "desde": 30000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1410,7 +1323,7 @@
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 32000,
+     "precio": 30000,
      "hay": true
     }
    ]
@@ -2614,6 +2527,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 135999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5808,
+   "titulo": "Black Desert : Standard Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Black Desert : Standard Edition",
+     "imagen": "img/black-desert-standard-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
@@ -6835,6 +6777,35 @@
    ]
   },
   {
+   "id": 5811,
+   "titulo": "Metal Gear Solid V: The Definitive Experience",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 68999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Metal Gear Solid V: The Definitive Experience",
+     "imagen": "img/metal-gear-solid-v-the-definitive-experience.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 68999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 68999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 88,
    "titulo": "METAL SLUG 3",
    "gancho": null,
@@ -9798,6 +9769,35 @@
     {
      "titulo": "Terraria – PlayStation®4 Edition",
      "imagen": "img/terraria-playstation4-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5809,
+   "titulo": "The Binding of Isaac: Rebirth",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 52999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "The Binding of Isaac: Rebirth",
+     "imagen": "img/the-binding-of-isaac-rebirth.webp"
     }
    ],
    "opciones": [
