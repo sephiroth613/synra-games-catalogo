@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T13:35:31.948Z",
+ "generado": "2026-12-18T13:55:54.910Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -8259,7 +8259,7 @@
    "titulo": "Red Dead Redemption 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 168999,
+   "desde": 52999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8272,13 +8272,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 168999,
+     "precio": 52999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 168999,
+     "precio": 52999,
      "hay": true
     }
    ]
@@ -9472,7 +9472,7 @@
    "titulo": "STAR WARS Jedi: Survivor™",
    "gancho": null,
    "clase": "individual",
-   "desde": 201999,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -9485,13 +9485,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 201999,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 201999,
+     "precio": 38999,
      "hay": true
     }
    ]
