@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T23:03:15.930Z",
+ "generado": "2026-12-18T23:07:34.764Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -187,6 +187,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6239,
+   "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
+     "imagen": "img/assassin-s-creed-valhalla-deluxe-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -452,35 +481,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 268999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6239,
-   "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 22999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
-     "imagen": "img/assassin-s-creed-valhalla-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22999,
      "hay": true
     }
    ]
