@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-17T18:04:23.416Z",
+ "generado": "2026-12-18T00:04:29.611Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -716,6 +716,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6223,
+   "titulo": "HOT WHEELS UNLEASHED™ 2 - Turbocharged PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 137999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "HOT WHEELS UNLEASHED™ 2 - Turbocharged PS4 & PS5",
+     "imagen": "img/hot-wheels-unleashed-2-turbocharged-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 137999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 137999,
      "hay": true
     }
    ]
