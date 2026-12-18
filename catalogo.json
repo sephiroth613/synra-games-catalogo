@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T02:07:54.261Z",
+ "generado": "2026-12-18T12:56:08.141Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1663,7 +1663,7 @@
    "titulo": "A Way Out",
    "gancho": null,
    "clase": "individual",
-   "desde": 102999,
+   "desde": 22999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1676,13 +1676,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 102999,
+     "precio": 22999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 102999,
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -5974,7 +5974,7 @@
    "titulo": "It Takes Two PS4™ & PS5™",
    "gancho": null,
    "clase": "individual",
-   "desde": 102999,
+   "desde": 38999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5987,13 +5987,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 102999,
+     "precio": 38999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 102999,
+     "precio": 38999,
      "hay": true
     }
    ]
