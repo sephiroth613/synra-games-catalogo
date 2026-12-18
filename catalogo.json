@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T19:20:01.247Z",
+ "generado": "2026-12-18T22:55:56.108Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -187,63 +187,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6138,
-   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 24000,
-   "hay": true,
-   "portada": "img/combo-6138.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 24000,
      "hay": true
     }
    ]
@@ -514,30 +457,30 @@
    ]
   },
   {
-   "id": 6133,
-   "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
+   "id": 6239,
+   "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 268999,
+   "desde": 22999,
    "hay": true,
    "portada": null,
    "juegos": [
     {
-     "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
-     "imagen": "img/call-of-duty-black-ops-7-cross-gen-bundle.webp"
+     "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
+     "imagen": "img/assassin-s-creed-valhalla-deluxe-edition.webp"
     }
    ],
    "opciones": [
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 268999,
+     "precio": 22999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 268999,
+     "precio": 22999,
      "hay": true
     }
    ]
@@ -604,93 +547,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6134,
-   "titulo": "God of War Laufey™",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 268999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "God of War Laufey™",
-     "imagen": "img/god-of-war-laufey.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 268999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 268999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6135,
-   "titulo": "God of War Laufey™ Digital Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 268999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "God of War Laufey™ Digital Deluxe Edition",
-     "imagen": "img/god-of-war-laufey-digital-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 268999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 268999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6131,
-   "titulo": "Grand Theft Auto VI",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 268999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Grand Theft Auto VI",
-     "imagen": "img/grand-theft-auto-vi.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 268999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 268999,
      "hay": true
     }
    ]
@@ -832,6 +688,63 @@
    ]
   },
   {
+   "id": 6138,
+   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 24000,
+   "hay": true,
+   "portada": "img/combo-6138.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 122,
    "titulo": "Spiderman Game of The Year",
    "gancho": null,
@@ -850,6 +763,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 32000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6133,
+   "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 268999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
+     "imagen": "img/call-of-duty-black-ops-7-cross-gen-bundle.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 268999,
      "hay": true
     }
    ]
@@ -1061,6 +1003,93 @@
      "consola": "PS5",
      "rol": "",
      "precio": 334999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6134,
+   "titulo": "God of War Laufey™",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 268999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "God of War Laufey™",
+     "imagen": "img/god-of-war-laufey.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6135,
+   "titulo": "God of War Laufey™ Digital Deluxe Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 268999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "God of War Laufey™ Digital Deluxe Edition",
+     "imagen": "img/god-of-war-laufey-digital-deluxe-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6131,
+   "titulo": "Grand Theft Auto VI",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 268999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Grand Theft Auto VI",
+     "imagen": "img/grand-theft-auto-vi.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 268999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 268999,
      "hay": true
     }
    ]
