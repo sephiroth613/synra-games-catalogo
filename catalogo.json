@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:12:30.971Z",
+ "generado": "2026-12-19T15:45:34.190Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -272,7 +272,7 @@
    "clase": "combo",
    "desde": 55000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6166.jpg",
    "juegos": [
     {
      "titulo": "Grand Theft Auto V (PS4 & PS5)",
