@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T15:45:34.190Z",
+ "generado": "2026-12-19T15:45:54.864Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -568,6 +568,80 @@
      "consola": "PS5",
      "rol": "",
      "precio": 135999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6229,
+   "titulo": "Pack Accion: Star Wars + MKX + Sniper",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "STAR WARS™ Battlefront™ II",
+     "imagen": "img/star-wars-battlefront-ii.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts 2 Complete Edition",
+     "imagen": "img/sniper-ghost-warrior-contracts-2-complete-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6227,
+   "titulo": "Pack Indie Premium: Unravel Two + Child of Light",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Degrees of Separation",
+     "imagen": "img/degrees-of-separation.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
