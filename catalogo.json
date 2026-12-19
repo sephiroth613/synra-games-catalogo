@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T00:32:49.623Z",
+ "generado": "2026-12-19T00:36:36.042Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -195,8 +195,8 @@
    "id": 6239,
    "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
    "gancho": null,
-   "clase": "individual",
-   "desde": 22999,
+   "clase": "combo",
+   "desde": 49000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -209,13 +209,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 22999,
+     "precio": 49000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 22999,
+     "precio": 49000,
      "hay": true
     }
    ]
