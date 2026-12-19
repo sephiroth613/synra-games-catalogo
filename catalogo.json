@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:12:26.526Z",
+ "generado": "2026-12-19T16:16:49.827Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -616,7 +616,7 @@
    "clase": "combo",
    "desde": 30000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6227.jpg",
    "juegos": [
     {
      "titulo": "Child of Light",
