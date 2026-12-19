@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Synra Games">
 <meta property="og:url" content="https://sephiroth613.github.io/synra-games-catalogo/">
-<meta property="og:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumt11i">
-<meta property="og:image:secure_url" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumt11i">
+<meta property="og:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
+<meta property="og:image:secure_url" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="497">
 <meta property="og:image:alt" content="Synra Games">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumt11i">
+<meta name="twitter:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
 <link rel="apple-touch-icon" href="https://sephiroth613.github.io/synra-games-catalogo/img/logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -869,13 +869,15 @@
     filter:blur(24px) brightness(.42) saturate(1.25);
   }
   .con-fondo .portadas{padding:0 12px}
-  .portadas-2 .port img,.portadas-2 .sin-port{aspect-ratio:3/4}
+  /* 2 juegos: mismo marco que los sueltos (10:11, recorte abajo) para que no
+     se vea la franja PS4 | PS5 de arriba (2026-12-19) */
+  .portadas-2 .port img,.portadas-2 .sin-port{aspect-ratio:10/11;object-position:center bottom}
   /* combo de un solo juego (Spiderman GOTY, 2026-12-19): la carátula sola,
      grande y centrada, entera y sin recorte; antes quedaba chiquita en una
      esquina de la rejilla de 2 */
   .portadas.portadas-1{grid-template-columns:minmax(0,min(78%,300px));justify-content:center}
   .portadas-1 .port{box-shadow:0 10px 30px rgba(0,0,0,.55)}
-  .portadas-1 .port img,.portadas-1 .sin-port{aspect-ratio:3/4;object-position:center}
+  .portadas-1 .port img,.portadas-1 .sin-port{aspect-ratio:10/11;object-position:center bottom}
   .portadas-1 .port figcaption{font-size:.85rem}
   #g-combos.activo .combo-media.con-fondo{margin:0 12px 10px}
 
