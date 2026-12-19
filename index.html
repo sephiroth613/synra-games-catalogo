@@ -12,14 +12,14 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Synra Games">
 <meta property="og:url" content="https://sephiroth613.github.io/synra-games-catalogo/">
-<meta property="og:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
-<meta property="og:image:secure_url" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
+<meta property="og:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxun2g52">
+<meta property="og:image:secure_url" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxun2g52">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1280">
 <meta property="og:image:height" content="497">
 <meta property="og:image:alt" content="Synra Games">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxumxpfh">
+<meta name="twitter:image" content="https://sephiroth613.github.io/synra-games-catalogo/img/portada.jpg?v=mxun2g52">
 <link rel="apple-touch-icon" href="https://sephiroth613.github.io/synra-games-catalogo/img/logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -582,10 +582,17 @@
   }
   .portadas.portadas-3{grid-template-columns:repeat(3,1fr)}
   .portadas-3 .port figcaption{font-size:.62rem}
-  .port{position:relative;border-radius:8px;overflow:hidden;background:var(--sup2)}
-  /* mismo recorte que en los sueltos: fuera la franja de cabecera */
+  .port{position:relative;border-radius:8px;overflow:hidden;background:var(--sup2);aspect-ratio:10/11}
+  /*
+   * Fuera la franja de cabecera (PS4 | PS5) en TODAS las carátulas.
+   * Con solo aspect-ratio el recorte dependía de la forma del archivo: una
+   * carátula menos alta que 1:1,25 seguía enseñando la franja (MW2,
+   * 2026-12-19). Ahora la imagen es un 16% más alta que el marco y se pega
+   * abajo: el 14% de arriba queda siempre fuera, sea cual sea el archivo.
+   */
   .port img{
-    width:100%;aspect-ratio:10/11;
+    position:absolute;left:0;bottom:0;
+    width:100%;height:116%;
     object-fit:cover;object-position:center bottom;
     display:block;
   }
@@ -871,13 +878,13 @@
   .con-fondo .portadas{padding:0 12px}
   /* 2 juegos: mismo marco que los sueltos (10:11, recorte abajo) para que no
      se vea la franja PS4 | PS5 de arriba (2026-12-19) */
-  .portadas-2 .port img,.portadas-2 .sin-port{aspect-ratio:10/11;object-position:center bottom}
+  .portadas-2 .port,.portadas-2 .sin-port{aspect-ratio:10/11}
   /* combo de un solo juego (Spiderman GOTY, 2026-12-19): la carátula sola,
      grande y centrada, entera y sin recorte; antes quedaba chiquita en una
      esquina de la rejilla de 2 */
   .portadas.portadas-1{grid-template-columns:minmax(0,min(78%,300px));justify-content:center}
   .portadas-1 .port{box-shadow:0 10px 30px rgba(0,0,0,.55)}
-  .portadas-1 .port img,.portadas-1 .sin-port{aspect-ratio:10/11;object-position:center bottom}
+  .portadas-1 .port,.portadas-1 .sin-port{aspect-ratio:10/11}
   .portadas-1 .port figcaption{font-size:.85rem}
   #g-combos.activo .combo-media.con-fondo{margin:0 12px 10px}
 
