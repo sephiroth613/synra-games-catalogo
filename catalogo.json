@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T00:37:03.301Z",
+ "generado": "2026-12-19T00:40:04.497Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -198,7 +198,7 @@
    "clase": "combo",
    "desde": 49000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6239.jpg",
    "juegos": [
     {
      "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
