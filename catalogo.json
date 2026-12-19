@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:16:49.827Z",
+ "generado": "2026-12-19T16:18:25.350Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -579,7 +579,7 @@
    "clase": "combo",
    "desde": 40000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6229.jpg",
    "juegos": [
     {
      "titulo": "STAR WARS™ Battlefront™ II",
