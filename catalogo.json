@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-19T16:38:32.474Z",
+ "generado": "2026-12-20T00:38:33.577Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -92,41 +92,6 @@
    ]
   },
   {
-   "id": 5783,
-   "titulo": "CRASH & KOMBAT PACK",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-5783.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5971,
    "titulo": "COMBO CODMODERWARFA",
    "gancho": null,
@@ -187,6 +152,41 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5783,
+   "titulo": "CRASH & KOMBAT PACK",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": "img/combo-5783.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
@@ -1020,7 +1020,7 @@
    "titulo": "DRAGON BALL Z : KAKAROT - MASTER EDITION",
    "gancho": null,
    "clase": "individual",
-   "desde": 336999,
+   "desde": 335999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -1033,13 +1033,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 336999,
+     "precio": 335999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 336999,
+     "precio": 335999,
      "hay": true
     }
    ]
@@ -7799,7 +7799,7 @@
    "titulo": "Need for Speed™ Ultimate Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 336999,
+   "desde": 335999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7820,13 +7820,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 336999,
+     "precio": 335999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 336999,
+     "precio": 335999,
      "hay": true
     }
    ]
