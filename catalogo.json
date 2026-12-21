@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T19:24:26.067Z",
+ "generado": "2026-12-21T21:23:39.577Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -379,6 +379,63 @@
    ]
   },
   {
+   "id": 6138,
+   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6138.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6006,
    "titulo": "COMBO MOTOGMORTACHILD",
    "gancho": null,
@@ -736,63 +793,6 @@
     {
      "titulo": "Assassin’s Creed Chronicles: India",
      "imagen": "img/assassin-s-creed-chronicles-india.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6138,
-   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 24000,
-   "hay": true,
-   "portada": "img/combo-6138.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
     }
    ],
    "opciones": [
