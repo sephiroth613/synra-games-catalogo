@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:14:33.318Z",
+ "generado": "2026-12-22T15:15:24.297Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -977,7 +977,7 @@
    "clase": "combo",
    "desde": 30000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6317.jpg",
    "juegos": [
     {
      "titulo": "Unravel Two",
