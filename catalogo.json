@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:08:12.923Z",
+ "generado": "2026-12-22T15:09:16.235Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -623,7 +623,7 @@
    "clase": "combo",
    "desde": 52000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6325.jpg",
    "juegos": [
     {
      "titulo": "Overcooked",
