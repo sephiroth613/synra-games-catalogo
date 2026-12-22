@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T02:47:37.036Z",
+ "generado": "2026-12-22T14:49:21.509Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -659,43 +659,6 @@
    ]
   },
   {
-   "id": 6227,
-   "titulo": "Pack Indie Premium: Unravel Two + Child of Light",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-6227.jpg",
-   "juegos": [
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Degrees of Separation",
-     "imagen": "img/degrees-of-separation.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6181,
    "titulo": "Subnautica PS4 & PS5",
    "gancho": null,
@@ -720,55 +683,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 101999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6200,
-   "titulo": "Tomb Raider + Unravel Yarny Bundle",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 24000,
-   "hay": true,
-   "portada": "img/combo-6200.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Assassin’s Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 24000,
      "hay": true
     }
    ]
