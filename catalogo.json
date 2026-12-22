@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T02:41:53.460Z",
+ "generado": "2026-12-22T02:47:37.036Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -774,6 +774,35 @@
    ]
   },
   {
+   "id": 4943,
+   "titulo": "Cuphead",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 36000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Cuphead",
+     "imagen": "img/cuphead.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 36000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 36000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 122,
    "titulo": "Spiderman Game of The Year",
    "gancho": null,
@@ -937,35 +966,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 4943,
-   "titulo": "Cuphead",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 36000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Cuphead",
-     "imagen": "img/cuphead.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 36000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 36000,
      "hay": true
     }
    ]
