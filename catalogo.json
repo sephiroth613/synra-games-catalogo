@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T22:23:47.845Z",
+ "generado": "2026-12-22T22:24:13.715Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -741,6 +741,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6373,
+   "titulo": "COMBO DEPORTES & SHOOTER LOOTER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 20000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MLB The Show 21 PS4",
+     "imagen": "img/mlb-the-show-21-ps4.webp"
+    },
+    {
+     "titulo": "Borderlands 3 PS4 & PS5",
+     "imagen": "img/borderlands-3-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 20000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 20000,
      "hay": true
     }
    ]
