@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T14:49:21.509Z",
+ "generado": "2026-12-22T14:49:44.475Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -538,6 +538,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 166999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6316,
+   "titulo": "Cuphead - The Delicious Last Course",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Cuphead - The Delicious Last Course",
+     "imagen": "img/cuphead-the-delicious-last-course.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
