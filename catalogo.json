@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:28:04.949Z",
+ "generado": "2026-12-22T18:55:20.297Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -61,7 +61,7 @@
    "titulo": "COMBO CRASHCODMODER",
    "gancho": null,
    "clase": "combo",
-   "desde": 34000,
+   "desde": 36000,
    "hay": true,
    "portada": "img/combo-5782.jpg",
    "juegos": [
@@ -86,13 +86,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 34000,
+     "precio": 36000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 34000,
+     "precio": 36000,
      "hay": true
     }
    ]
@@ -589,35 +589,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6186,
-   "titulo": "ACE COMBAT 8: WINGS OF THEVE",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 166999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "ACE COMBAT 8: WINGS OF THEVE",
-     "imagen": "img/ace-combat-8-wings-of-theve.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 166999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 166999,
      "hay": true
     }
    ]
@@ -1245,6 +1216,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 32000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6186,
+   "titulo": "ACE COMBAT 8: WINGS OF THEVE",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 166999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "ACE COMBAT 8: WINGS OF THEVE",
+     "imagen": "img/ace-combat-8-wings-of-theve.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 166999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 166999,
      "hay": true
     }
    ]
