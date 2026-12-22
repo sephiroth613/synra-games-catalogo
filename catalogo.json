@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:13:32.477Z",
+ "generado": "2026-12-22T15:14:33.318Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -932,7 +932,7 @@
    "clase": "combo",
    "desde": 52000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6326.jpg",
    "juegos": [
     {
      "titulo": "Dying Light Definitive Edition",
