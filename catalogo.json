@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:02:35.401Z",
+ "generado": "2026-12-22T15:03:17.494Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -514,6 +514,80 @@
    ]
   },
   {
+   "id": 6328,
+   "titulo": "AC Chronicles + Resident Evil 0 + Sonic Colors",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Sonic Colors: Ultimate - Digital Deluxe",
+     "imagen": "img/sonic-colors-ultimate-digital-deluxe.webp"
+    },
+    {
+     "titulo": "Resident Evil 0",
+     "imagen": "img/resident-evil-0.webp"
+    },
+    {
+     "titulo": "Assassin’s Creed® Chronicles: Russia",
+     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6327,
+   "titulo": "AC Chronicles + Ultra Street Fighter IV + One Piece Burning Blood",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "One Piece Burning Blood",
+     "imagen": "img/one-piece-burning-blood.webp"
+    },
+    {
+     "titulo": "Ultra Street Fighter™ IV",
+     "imagen": "img/ultra-street-fighter-iv.webp"
+    },
+    {
+     "titulo": "Assassin’s Creed Chronicles: India",
+     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6186,
    "titulo": "ACE COMBAT 8: WINGS OF THEVE",
    "gancho": null,
@@ -538,6 +612,125 @@
      "consola": "PS5",
      "rol": "",
      "precio": 166999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6325,
+   "titulo": "COD Black Ops III + Metro Exodus + Overcooked",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Overcooked",
+     "imagen": "img/overcooked.webp"
+    },
+    {
+     "titulo": "Metro Exodus: Gold Edition",
+     "imagen": "img/metro-exodus-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
+     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6320,
+   "titulo": "COD MW Remastered + Crash Team Racing Nitro-Fueled + Spyro Game Bundle + Crash B",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": "img/spyro-reignited-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6322,
+   "titulo": "COD WWII + A Way Out + Need for Speed Hot Pursuit Remastered",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Need for Speed™ Hot Pursuit Remastered",
+     "imagen": "img/need-for-speed-hot-pursuit-remastered.webp"
+    },
+    {
+     "titulo": "A Way Out",
+     "imagen": "img/a-way-out.webp"
+    },
+    {
+     "titulo": "Call of Duty®: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
      "hay": true
     }
    ]
@@ -601,6 +794,80 @@
    ]
   },
   {
+   "id": 6318,
+   "titulo": "Dead Island Definitive Edition + Rabbids + Borderlands 3 PS4 & PS5",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Borderlands 3 PS4™ & PS5™",
+     "imagen": "img/borderlands-3-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Rabbids®: Party of Legends",
+     "imagen": "img/rabbids-party-of-legends.webp"
+    },
+    {
+     "titulo": "Dead Island Definitive Edition",
+     "imagen": "img/dead-island-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6323,
+   "titulo": "Gang Beasts + Sniper Ghost Warrior Contracts 2 + WRC 7 FIA World Rally Champions",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "WRC 7 FIA World Rally Championship",
+     "imagen": "img/wrc-7-fia-world-rally-championship.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts 2",
+     "imagen": "img/sniper-ghost-warrior-contracts-2.webp"
+    },
+    {
+     "titulo": "Gang Beasts",
+     "imagen": "img/gang-beasts.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6196,
    "titulo": "Hello Neighbor 2",
    "gancho": null,
@@ -654,6 +921,272 @@
      "consola": "PS5",
      "rol": "",
      "precio": 133999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6326,
+   "titulo": "It Takes Two PS4 & PS5 + Sniper Ghost Warrior Contracts 1 & 2 Double Pack + Dyin",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Dying Light Definitive Edition",
+     "imagen": "img/dying-light-definitive-edition.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts",
+     "imagen": "img/sniper-ghost-warrior-contracts.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts 2",
+     "imagen": "img/sniper-ghost-warrior-contracts-2.webp"
+    },
+    {
+     "titulo": "It Takes Two PS4™ & PS5™",
+     "imagen": "img/it-takes-two-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6317,
+   "titulo": "Mortal Kombat X + Unravel Two + Batman",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6319,
+   "titulo": "Shadow of the Tomb Raider Definitive Edition + COD MW2 Campaign Remastered + Mor",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6321,
+   "titulo": "STAR WARS Battlefront II + Unravel Yarny Bundle + Rise of the Tomb Raider",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed® Origins - GOLD EDITION",
+     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "STAR WARS™ Battlefront™ II",
+     "imagen": "img/star-wars-battlefront-ii.webp"
+    },
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6324,
+   "titulo": "Tomb Raider + Resident Evil 6 + Ghost Recon Breakpoint",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    },
+    {
+     "titulo": "Tom Clancy's Ghost Recon® Breakpoint",
+     "imagen": "img/tom-clancy-s-ghost-recon-breakpoint.webp"
+    },
+    {
+     "titulo": "Resident Evil 6",
+     "imagen": "img/resident-evil-6.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6329,
+   "titulo": "UNCHARTED 4 + Dying Light 2 Stay Human PS4&PS5 + RESIDENT EVIL REVELATIONS",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "RESIDENT EVIL REVELATIONS",
+     "imagen": "img/resident-evil-revelations.webp"
+    },
+    {
+     "titulo": "Dying Light 2 Stay Human PS4&PS5",
+     "imagen": "img/dying-light-2-stay-human-ps4-ps5.webp"
+    },
+    {
+     "titulo": "UNCHARTED 4: A Thief's End",
+     "imagen": "img/uncharted-4-a-thief-s-end.webp"
+    },
+    {
+     "titulo": "UNCHARTED: The Lost Legacy",
+     "imagen": "img/uncharted-the-lost-legacy.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
      "hay": true
     }
    ]
