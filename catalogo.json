@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:20:02.817Z",
+ "generado": "2026-12-22T15:20:39.425Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1157,7 +1157,7 @@
    "clase": "combo",
    "desde": 52000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6329.jpg",
    "juegos": [
     {
      "titulo": "RESIDENT EVIL REVELATIONS",
