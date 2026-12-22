@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:15:24.297Z",
+ "generado": "2026-12-22T15:16:24.167Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1014,7 +1014,7 @@
    "clase": "combo",
    "desde": 40000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6319.jpg",
    "juegos": [
     {
      "titulo": "Mortal Kombat 11",
