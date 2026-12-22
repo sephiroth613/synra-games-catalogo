@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T22:24:13.715Z",
+ "generado": "2026-12-22T23:17:42.102Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -163,41 +163,6 @@
    ]
   },
   {
-   "id": 5783,
-   "titulo": "CRASH & KOMBAT PACK",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-5783.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5960,
    "titulo": "COMBO BATMANBURNOUT",
    "gancho": null,
@@ -340,49 +305,6 @@
    ]
   },
   {
-   "id": 5661,
-   "titulo": "COMBO CODMODERMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 36000,
-   "hay": true,
-   "portada": "img/combo-5661.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    },
-    {
-     "titulo": "MXGP - The Official Motocross Videogame",
-     "imagen": "img/mxgp-the-official-motocross-videogame.webp"
-    },
-    {
-     "titulo": "DUCATI - 90th Anniversary",
-     "imagen": "img/ducati-90th-anniversary.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 36000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6008,
    "titulo": "COMBO CRASHMORTA",
    "gancho": null,
@@ -413,6 +335,41 @@
      "consola": "PS5",
      "rol": "",
      "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5783,
+   "titulo": "CRASH & KOMBAT PACK",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": "img/combo-5783.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
@@ -1014,6 +971,35 @@
    ]
   },
   {
+   "id": 6378,
+   "titulo": "MLB® The Show™ 21 PS4",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MLB® The Show™ 21 PS4",
+     "imagen": "img/mlb-the-show-21-ps4.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6317,
    "titulo": "Mortal Kombat X + Unravel Two + Batman",
    "gancho": null,
@@ -1046,6 +1032,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 30000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6380,
+   "titulo": "MudRunner - American Wilds Edition [PS4 & PS5]",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 51999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MudRunner - American Wilds Edition [PS4 & PS5]",
+     "imagen": "img/mudrunner-american-wilds-edition-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 51999,
      "hay": true
     }
    ]
@@ -1194,6 +1209,35 @@
    ]
   },
   {
+   "id": 6379,
+   "titulo": "Truck Simulator Euro Roads 2026",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 51999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Truck Simulator Euro Roads 2026",
+     "imagen": "img/truck-simulator-euro-roads-2026.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6329,
    "titulo": "UNCHARTED 4 + Dying Light 2 Stay Human PS4&PS5 + RESIDENT EVIL REVELATIONS",
    "gancho": null,
@@ -1230,6 +1274,49 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5661,
+   "titulo": "COMBO CODMODERMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 36000,
+   "hay": true,
+   "portada": "img/combo-5661.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    },
+    {
+     "titulo": "MXGP - The Official Motocross Videogame",
+     "imagen": "img/mxgp-the-official-motocross-videogame.webp"
+    },
+    {
+     "titulo": "DUCATI - 90th Anniversary",
+     "imagen": "img/ducati-90th-anniversary.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 36000,
      "hay": true
     }
    ]
