@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T18:59:45.801Z",
+ "generado": "2026-12-22T19:03:50.967Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -61,7 +61,7 @@
    "titulo": "COMBO CRASHCODMODER",
    "gancho": null,
    "clase": "combo",
-   "desde": 36000,
+   "desde": 34000,
    "hay": true,
    "portada": "img/combo-5782.jpg",
    "juegos": [
@@ -86,13 +86,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 36000,
+     "precio": 34000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 36000,
+     "precio": 34000,
      "hay": true
     }
    ]
