@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T14:49:44.475Z",
+ "generado": "2026-12-22T14:52:08.862Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -601,35 +601,6 @@
    ]
   },
   {
-   "id": 6180,
-   "titulo": "FARCRY 6 Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 68999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "FARCRY 6 Deluxe Edition",
-     "imagen": "img/farcry-6-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 68999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 68999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6196,
    "titulo": "Hello Neighbor 2",
    "gancho": null,
@@ -683,35 +654,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 133999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6181,
-   "titulo": "Subnautica PS4 & PS5",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 101999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Subnautica PS4 & PS5",
-     "imagen": "img/subnautica-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 101999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 101999,
      "hay": true
     }
    ]
@@ -1009,6 +951,35 @@
    ]
   },
   {
+   "id": 6180,
+   "titulo": "FARCRY 6 Deluxe Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 68999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "FARCRY 6 Deluxe Edition",
+     "imagen": "img/farcry-6-deluxe-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 68999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 68999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6134,
    "titulo": "God of War Laufey™",
    "gancho": null,
@@ -1294,6 +1265,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6181,
+   "titulo": "Subnautica PS4 & PS5",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 101999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Subnautica PS4 & PS5",
+     "imagen": "img/subnautica-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 101999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 101999,
      "hay": true
     }
    ]
