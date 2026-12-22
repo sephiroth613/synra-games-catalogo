@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T01:23:29.683Z",
+ "generado": "2026-12-22T02:38:22.271Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -654,43 +654,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 133999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6229,
-   "titulo": "Pack Accion: Star Wars + MKX + Sniper",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 40000,
-   "hay": true,
-   "portada": "img/combo-6229.jpg",
-   "juegos": [
-    {
-     "titulo": "STAR WARS™ Battlefront™ II",
-     "imagen": "img/star-wars-battlefront-ii.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Sniper Ghost Warrior Contracts 2 Complete Edition",
-     "imagen": "img/sniper-ghost-warrior-contracts-2-complete-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 40000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 40000,
      "hay": true
     }
    ]
