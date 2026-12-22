@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T02:38:22.271Z",
+ "generado": "2026-12-22T02:39:16.371Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -3944,7 +3944,7 @@
    "titulo": "Cuphead",
    "gancho": null,
    "clase": "individual",
-   "desde": 38999,
+   "desde": 36000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3957,13 +3957,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 38999,
+     "precio": 36000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 38999,
+     "precio": 36000,
      "hay": true
     }
    ]
