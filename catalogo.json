@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T15:03:17.494Z",
+ "generado": "2026-12-22T15:07:03.908Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -520,7 +520,7 @@
    "clase": "combo",
    "desde": 52000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6328.jpg",
    "juegos": [
     {
      "titulo": "Sonic Colors: Ultimate - Digital Deluxe",
