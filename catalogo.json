@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T15:39:30.990Z",
+ "generado": "2026-12-23T16:28:52.604Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -913,6 +913,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6406,
+   "titulo": "MediEvil",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MediEvil",
+     "imagen": "img/medievil.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
      "hay": true
     }
    ]
