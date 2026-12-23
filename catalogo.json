@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T02:39:19.749Z",
+ "generado": "2026-12-23T02:40:01.066Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -370,141 +370,6 @@
      "consola": "PS4",
      "rol": "",
      "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6138,
-   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-6138.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6006,
-   "titulo": "COMBO MOTOGMORTACHILD",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-6006.jpg",
-   "juegos": [
-    {
-     "titulo": "MotoGP22 PS4 & PS5",
-     "imagen": "img/motogp22-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6166,
-   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 52000,
-   "hay": true,
-   "portada": "img/combo-6166.jpg",
-   "juegos": [
-    {
-     "titulo": "Grand Theft Auto V (PS4 & PS5)",
-     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 52000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 52000,
      "hay": true
     }
    ]
@@ -1279,6 +1144,63 @@
    ]
   },
   {
+   "id": 6138,
+   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 24000,
+   "hay": true,
+   "portada": "img/combo-6138.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5661,
    "titulo": "COMBO CODMODERMORTA",
    "gancho": null,
@@ -1322,6 +1244,43 @@
    ]
   },
   {
+   "id": 6006,
+   "titulo": "COMBO MOTOGMORTACHILD",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 24000,
+   "hay": true,
+   "portada": "img/combo-6006.jpg",
+   "juegos": [
+    {
+     "titulo": "MotoGP22 PS4 & PS5",
+     "imagen": "img/motogp22-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 4943,
    "titulo": "Cuphead",
    "gancho": null,
@@ -1346,6 +1305,47 @@
      "consola": "PS5",
      "rol": "",
      "precio": 36000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6166,
+   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 55000,
+   "hay": true,
+   "portada": "img/combo-6166.jpg",
+   "juegos": [
+    {
+     "titulo": "Grand Theft Auto V (PS4 & PS5)",
+     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 55000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 55000,
      "hay": true
     }
    ]
