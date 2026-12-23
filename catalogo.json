@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T01:54:00.782Z",
+ "generado": "2026-12-23T02:39:19.749Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -102,7 +102,7 @@
    "titulo": "COMBO CODMODERWARFA",
    "gancho": null,
    "clase": "combo",
-   "desde": 38000,
+   "desde": 40000,
    "hay": true,
    "portada": "img/combo-5971.jpg",
    "juegos": [
@@ -151,83 +151,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 38000,
+     "precio": 40000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 38000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5960,
-   "titulo": "COMBO BATMANBURNOUT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": "img/combo-5960.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Knight",
-     "imagen": "img/batman-arkham-knight.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Asylum",
-     "imagen": "img/batman-arkham-asylum.webp"
-    },
-    {
-     "titulo": "Batman: Arkham City",
-     "imagen": "img/batman-arkham-city.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6008,
-   "titulo": "COMBO CRASHMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": "img/combo-6008.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Spyro Reignited Trilogy",
-     "imagen": "img/spyro-reignited-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
+     "precio": 40000,
      "hay": true
     }
    ]
@@ -335,6 +265,76 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5960,
+   "titulo": "COMBO BATMANBURNOUT",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-5960.jpg",
+   "juegos": [
+    {
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Asylum",
+     "imagen": "img/batman-arkham-asylum.webp"
+    },
+    {
+     "titulo": "Batman: Arkham City",
+     "imagen": "img/batman-arkham-city.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6008,
+   "titulo": "COMBO CRASHMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6008.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": "img/spyro-reignited-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
      "hay": true
     }
    ]
