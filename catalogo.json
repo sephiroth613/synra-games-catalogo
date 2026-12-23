@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T17:24:34.852Z",
+ "generado": "2026-12-23T20:19:44.706Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -588,6 +588,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6407,
+   "titulo": "COMBO ASSASIN-RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 53000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Assasins Creed Mirage Standard",
+     "imagen": "img/assasins-creed-mirage-standard.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 53000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 53000,
      "hay": true
     }
    ]
