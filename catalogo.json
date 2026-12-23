@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T12:06:33.437Z",
+ "generado": "2026-12-23T15:29:01.645Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -979,35 +979,6 @@
    ]
   },
   {
-   "id": 6196,
-   "titulo": "Hello Neighbor 2",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 102999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Hello Neighbor 2",
-     "imagen": "img/hello-neighbor-2.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 102999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 102999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6223,
    "titulo": "HOT WHEELS UNLEASHED™ 2 - Turbocharged PS4 & PS5",
    "gancho": null,
@@ -1601,35 +1572,6 @@
    ]
   },
   {
-   "id": 5875,
-   "titulo": "Call of Duty®: Modern Warfare® 4",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 167999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 4",
-     "imagen": "img/call-of-duty-modern-warfare-4.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 167999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 167999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5973,
    "titulo": "Call of Duty®: Vanguard - Standard Edition",
    "gancho": null,
@@ -1865,6 +1807,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 267999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6196,
+   "titulo": "Hello Neighbor 2",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 102999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Hello Neighbor 2",
+     "imagen": "img/hello-neighbor-2.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 102999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 102999,
      "hay": true
     }
    ]
@@ -3915,6 +3886,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5875,
+   "titulo": "Call of Duty®: Modern Warfare® 4",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 167999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 4",
+     "imagen": "img/call-of-duty-modern-warfare-4.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 167999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 167999,
      "hay": true
     }
    ]
