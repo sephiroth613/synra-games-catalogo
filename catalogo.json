@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:34:33.232Z",
+ "generado": "2026-12-23T20:35:05.610Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -220,6 +220,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 53000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6408,
+   "titulo": "COMBO BLACKOPS7-METRO EXODUS",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 135000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty Black Ops 7",
+     "imagen": "img/call-of-duty-black-ops-7.webp"
+    },
+    {
+     "titulo": "Metro Exodus: Gold Edition",
+     "imagen": "img/metro-exodus-gold-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 135000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 135000,
      "hay": true
     }
    ]
@@ -621,39 +654,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6408,
-   "titulo": "COMBO BLACKOPS7-METRO EXODUS",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 135000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty Black Ops 7",
-     "imagen": "img/call-of-duty-black-ops-7.webp"
-    },
-    {
-     "titulo": "Metro Exodus: Gold Edition",
-     "imagen": "img/metro-exodus-gold-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 135000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 135000,
      "hay": true
     }
    ]
