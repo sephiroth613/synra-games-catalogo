@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T02:42:41.662Z",
+ "generado": "2026-12-23T02:43:07.811Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -3686,35 +3686,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 68999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 23,
-   "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 51999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
-     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 51999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 51999,
      "hay": true
     }
    ]
