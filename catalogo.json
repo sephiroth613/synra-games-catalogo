@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T02:43:29.506Z",
+ "generado": "2026-12-23T02:54:03.241Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -102,7 +102,7 @@
    "titulo": "COMBO CODMODERWARFA",
    "gancho": null,
    "clase": "combo",
-   "desde": 40000,
+   "desde": 38000,
    "hay": true,
    "portada": "img/combo-5971.jpg",
    "juegos": [
@@ -151,13 +151,83 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 40000,
+     "precio": 38000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 40000,
+     "precio": 38000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5960,
+   "titulo": "COMBO BATMANBURNOUT",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": "img/combo-5960.jpg",
+   "juegos": [
+    {
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Asylum",
+     "imagen": "img/batman-arkham-asylum.webp"
+    },
+    {
+     "titulo": "Batman: Arkham City",
+     "imagen": "img/batman-arkham-city.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6008,
+   "titulo": "COMBO CRASHMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": "img/combo-6008.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": "img/spyro-reignited-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
      "hay": true
     }
    ]
@@ -270,76 +340,6 @@
    ]
   },
   {
-   "id": 5960,
-   "titulo": "COMBO BATMANBURNOUT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-5960.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Knight",
-     "imagen": "img/batman-arkham-knight.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Asylum",
-     "imagen": "img/batman-arkham-asylum.webp"
-    },
-    {
-     "titulo": "Batman: Arkham City",
-     "imagen": "img/batman-arkham-city.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6008,
-   "titulo": "COMBO CRASHMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-6008.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Spyro Reignited Trilogy",
-     "imagen": "img/spyro-reignited-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5783,
    "titulo": "CRASH & KOMBAT PACK",
    "gancho": null,
@@ -370,6 +370,141 @@
      "consola": "PS4",
      "rol": "",
      "precio": 30000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6138,
+   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6138.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel",
+     "imagen": "img/unravel.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: WWII - Gold Edition",
+     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
+    },
+    {
+     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6006,
+   "titulo": "COMBO MOTOGMORTACHILD",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 23000,
+   "hay": true,
+   "portada": "img/combo-6006.jpg",
+   "juegos": [
+    {
+     "titulo": "MotoGP22 PS4 & PS5",
+     "imagen": "img/motogp22-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
+     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6166,
+   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 52000,
+   "hay": true,
+   "portada": "img/combo-6166.jpg",
+   "juegos": [
+    {
+     "titulo": "Grand Theft Auto V (PS4 & PS5)",
+     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
+     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52000,
      "hay": true
     }
    ]
@@ -444,6 +579,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6393,
+   "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 52999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Black Ops III - Zombies Chronicles Edition",
+     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52999,
      "hay": true
     }
    ]
@@ -1226,63 +1390,6 @@
    ]
   },
   {
-   "id": 6138,
-   "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 24000,
-   "hay": true,
-   "portada": "img/combo-6138.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel",
-     "imagen": "img/unravel.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: WWII - Gold Edition",
-     "imagen": "img/call-of-duty-wwii-gold-edition.webp"
-    },
-    {
-     "titulo": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-2-campaign-remastered.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 5661,
    "titulo": "COMBO CODMODERMORTA",
    "gancho": null,
@@ -1326,43 +1433,6 @@
    ]
   },
   {
-   "id": 6006,
-   "titulo": "COMBO MOTOGMORTACHILD",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 24000,
-   "hay": true,
-   "portada": "img/combo-6006.jpg",
-   "juegos": [
-    {
-     "titulo": "MotoGP22 PS4 & PS5",
-     "imagen": "img/motogp22-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11 Ultimate PS4 & PS5",
-     "imagen": "img/mortal-kombat-11-ultimate-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 24000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 4943,
    "titulo": "Cuphead",
    "gancho": null,
@@ -1387,47 +1457,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 36000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6166,
-   "titulo": "GTA V + TRILOGÍA TOMB RAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 55000,
-   "hay": true,
-   "portada": "img/combo-6166.jpg",
-   "juegos": [
-    {
-     "titulo": "Grand Theft Auto V (PS4 & PS5)",
-     "imagen": "img/grand-theft-auto-v-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Shadow of the Tomb Raider: Definitive Edition",
-     "imagen": "img/shadow-of-the-tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 55000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 55000,
      "hay": true
     }
    ]
@@ -2167,6 +2196,37 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5635,
+   "titulo": "COMBO CRASHKOMBAT",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 31000,
+   "hay": true,
+   "portada": "img/combo-5635.jpg",
+   "juegos": [
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 31000,
      "hay": true
     }
    ]
@@ -4233,37 +4293,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 39999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5635,
-   "titulo": "COMBO CRASHKOMBAT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 33000,
-   "hay": true,
-   "portada": "img/combo-5635.jpg",
-   "juegos": [
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 33000,
      "hay": true
     }
    ]
