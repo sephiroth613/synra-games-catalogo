@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T20:35:05.610Z",
+ "generado": "2026-12-23T20:37:58.054Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -198,7 +198,7 @@
    "clase": "combo",
    "desde": 53000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6407.jpg",
    "juegos": [
     {
      "titulo": "Assasins Creed Mirage Standard",
