@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-24T01:34:27.297Z",
+ "generado": "2026-12-24T18:48:02.966Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -34,11 +34,11 @@
     },
     {
      "titulo": "Assassin's Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+     "imagen": null
     },
     {
      "titulo": "Assassin's Creed Chronicles: Russia",
-     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -266,7 +266,7 @@
     },
     {
      "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
-     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -408,7 +408,7 @@
     },
     {
      "titulo": "Assassin’s Creed® Chronicles: Russia",
-     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -445,7 +445,7 @@
     },
     {
      "titulo": "Assassin’s Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -869,7 +869,7 @@
    "juegos": [
     {
      "titulo": "HOT WHEELS UNLEASHED™ 2 - Turbocharged PS4 & PS5",
-     "imagen": "img/hot-wheels-unleashed-2-turbocharged-ps4-ps5.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -1532,7 +1532,7 @@
    "juegos": [
     {
      "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
-     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -1824,7 +1824,7 @@
    "juegos": [
     {
      "titulo": "God of War Laufey™",
-     "imagen": "img/god-of-war-laufey.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -1853,7 +1853,7 @@
    "juegos": [
     {
      "titulo": "God of War Laufey™ Digital Deluxe Edition",
-     "imagen": "img/god-of-war-laufey-digital-deluxe-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -1969,7 +1969,7 @@
    "juegos": [
     {
      "titulo": "Nioh 2 Remastered – The Complete Edition PS4 & PS5",
-     "imagen": "img/nioh-2-remastered-the-complete-edition-ps4-ps5.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -2597,11 +2597,11 @@
     },
     {
      "titulo": "Assassin's Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+     "imagen": null
     },
     {
      "titulo": "Assassin's Creed Chronicles: Russia",
-     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -2630,7 +2630,7 @@
    "juegos": [
     {
      "titulo": "Assassin’s Creed Chronicles: India",
-     "imagen": "img/assassin-s-creed-chronicles-india.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -2687,16 +2687,8 @@
    "portada": null,
    "juegos": [
     {
-     "titulo": "Assassin's Creed IV Black Flag",
-     "imagen": "img/assassin-s-creed-iv-black-flag.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Unity",
-     "imagen": "img/assassin-s-creed-unity.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Syndicate",
-     "imagen": "img/assassin-s-creed-syndicate.webp"
+     "titulo": "Assassin's Creed Triple Pack: Black Flag, Unity, Syndicate",
+     "imagen": "img/assassin-s-creed-triple-pack-black-flag-unity-syndicate.webp"
     }
    ],
    "opciones": [
@@ -2783,7 +2775,7 @@
    "juegos": [
     {
      "titulo": "Assassin’s Creed® Chronicles: Russia",
-     "imagen": "img/assassin-s-creed-chronicles-russia.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -2957,7 +2949,7 @@
    "juegos": [
     {
      "titulo": "ASTRO BOT Rescue Mission™",
-     "imagen": "img/astro-bot-rescue-mission.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -3785,7 +3777,7 @@
    "juegos": [
     {
      "titulo": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
-     "imagen": "img/call-of-duty-black-ops-cold-war-cross-gen-bundle-ps4-ps5.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -5278,7 +5270,7 @@
    "juegos": [
     {
      "titulo": "Disney•Pixar Up",
-     "imagen": "img/disney-pixar-up.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -6065,7 +6057,7 @@
    "juegos": [
     {
      "titulo": "Ghost of Tsushima DIRECTOR’S CUT",
-     "imagen": "img/ghost-of-tsushima-director-s-cut.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7150,7 +7142,7 @@
    "juegos": [
     {
      "titulo": "LEGO® Star Wars™: The Skywalker Saga PS4 & PS5",
-     "imagen": "img/lego-star-wars-the-skywalker-saga-ps4-ps5.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7365,7 +7357,7 @@
    "juegos": [
     {
      "titulo": "MARVEL Tōkon: Fighting Souls",
-     "imagen": "img/marvel-tokon-fighting-souls.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7452,7 +7444,7 @@
    "juegos": [
     {
      "titulo": "Marvel’s Spider-Man 2",
-     "imagen": "img/marvel-s-spider-man-2.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7481,7 +7473,7 @@
    "juegos": [
     {
      "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
-     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7568,7 +7560,7 @@
    "juegos": [
     {
      "titulo": "Marvel’s Wolverine",
-     "imagen": "img/marvel-s-wolverine.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7597,7 +7589,7 @@
    "juegos": [
     {
      "titulo": "Mass Effect™: Andromeda – Standard Recruit Edition",
-     "imagen": "img/mass-effect-andromeda-standard-recruit-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7779,7 +7771,7 @@
    "juegos": [
     {
      "titulo": "Middle-earth™: Shadow of Mordor™",
-     "imagen": "img/middle-earth-shadow-of-mordor.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7841,7 +7833,7 @@
     },
     {
      "titulo": "Middle-earth™: Shadow of Mordor™",
-     "imagen": "img/middle-earth-shadow-of-mordor.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7928,7 +7920,7 @@
    "juegos": [
     {
      "titulo": "MLB® The Show™ 23 PS4™",
-     "imagen": "img/mlb-the-show-23-ps4.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -7957,7 +7949,7 @@
    "juegos": [
     {
      "titulo": "MLB® The Show™ 24 PS4™",
-     "imagen": "img/mlb-the-show-24-ps4.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -10317,7 +10309,7 @@
    "juegos": [
     {
      "titulo": "STAR WARS: Galactic Racer™",
-     "imagen": "img/star-wars-galactic-racer.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -10607,7 +10599,7 @@
    "juegos": [
     {
      "titulo": "Terraria – PlayStation®4 Edition",
-     "imagen": "img/terraria-playstation4-edition.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -10818,7 +10810,7 @@
    "juegos": [
     {
      "titulo": "The Last of Us™ Part II Remastered",
-     "imagen": "img/the-last-of-us-part-ii-remastered.webp"
+     "imagen": null
     }
    ],
    "opciones": [
@@ -11836,7 +11828,7 @@
    "juegos": [
     {
      "titulo": "Worms™ Battlegrounds",
-     "imagen": "img/worms-battlegrounds.webp"
+     "imagen": null
     }
    ],
    "opciones": [
