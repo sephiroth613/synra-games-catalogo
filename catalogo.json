@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T02:40:52.098Z",
+ "generado": "2026-12-25T02:41:34.555Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -663,7 +663,7 @@
    "titulo": "COMBO CRASH-CUPHEADDLC",
    "gancho": null,
    "clase": "combo",
-   "desde": 36000,
+   "desde": 22000,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -674,23 +674,19 @@
     {
      "titulo": "Crash Team Racing Nitro-Fueled",
      "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Cuphead - The Delicious Last Course",
-     "imagen": "img/cuphead-the-delicious-last-course.webp"
     }
    ],
    "opciones": [
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 36000,
+     "precio": 22000,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 36000,
+     "precio": 22000,
      "hay": true
     }
    ]
