@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T22:14:28.975Z",
+ "generado": "2026-12-25T22:16:12.590Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -836,6 +836,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 35000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6474,
+   "titulo": "COMBO MADUNRAVMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 25000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Mad Max",
+     "imagen": "img/mad-max.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 25000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 25000,
      "hay": true
     }
    ]
