@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T22:19:27.068Z",
+ "generado": "2026-12-25T23:19:46.517Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -152,35 +152,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6239,
-   "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 49000,
-   "hay": true,
-   "portada": "img/combo-6239.jpg",
-   "juegos": [
-    {
-     "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
-     "imagen": "img/assassin-s-creed-valhalla-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 49000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 49000,
      "hay": true
     }
    ]
@@ -489,41 +460,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5783,
-   "titulo": "CRASH & KOMBAT PACK",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-5783.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
      "hay": true
     }
    ]
@@ -1392,6 +1328,35 @@
    ]
   },
   {
+   "id": 6239,
+   "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 49000,
+   "hay": true,
+   "portada": "img/combo-6239.jpg",
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed Valhalla - Deluxe Edition",
+     "imagen": "img/assassin-s-creed-valhalla-deluxe-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 49000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 49000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 5661,
    "titulo": "COMBO CODMODERMORTA",
    "gancho": null,
@@ -1506,6 +1471,41 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 5783,
+   "titulo": "CRASH & KOMBAT PACK",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": "img/combo-5783.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
