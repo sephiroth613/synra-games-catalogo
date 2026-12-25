@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T21:10:05.536Z",
+ "generado": "2026-12-25T21:24:44.510Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -333,6 +333,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 51000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6448,
+   "titulo": "COMBO CRASH-CUPHEADDLC",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
      "hay": true
     }
    ]
@@ -803,39 +836,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 35000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6448,
-   "titulo": "COMBO CRASH-CUPHEADDLC",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
      "hay": true
     }
    ]
