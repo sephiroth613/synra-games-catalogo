@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T01:18:26.688Z",
+ "generado": "2026-12-25T01:52:49.874Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -9381,35 +9381,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 133999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5082,
-   "titulo": "Resident Evil Requiem Deluxe Edition",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 265999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Resident Evil Requiem Deluxe Edition",
-     "imagen": "img/resident-evil-requiem-deluxe-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 265999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 265999,
      "hay": true
     }
    ]
