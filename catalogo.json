@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T19:11:28.656Z",
+ "generado": "2026-12-25T19:33:18.723Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -658,6 +658,59 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6464,
+   "titulo": "COMBO BURNOMORTARISE",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 39999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Origins - GOLD EDITION",
+     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 39999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 39999,
      "hay": true
     }
    ]
