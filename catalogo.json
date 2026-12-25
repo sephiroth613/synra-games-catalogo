@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T00:20:47.368Z",
+ "generado": "2026-12-25T00:40:30.489Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -654,6 +654,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 35000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6448,
+   "titulo": "COMBO CRASH-CUPHEADDLC",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 36000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Crash Bandicoot N. Sane Trilogy",
+     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+    },
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Cuphead - The Delicious Last Course",
+     "imagen": "img/cuphead-the-delicious-last-course.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 36000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 36000,
      "hay": true
     }
    ]
