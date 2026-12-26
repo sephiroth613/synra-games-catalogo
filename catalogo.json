@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T01:24:54.193Z",
+ "generado": "2026-12-26T15:16:54.423Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -724,18 +724,14 @@
    ]
   },
   {
-   "id": 6320,
+   "id": 6482,
    "titulo": "COD MW Remastered + Crash Team Racing Nitro-Fueled + Spyro Game Bundle + Crash B",
    "gancho": null,
    "clase": "combo",
-   "desde": 40000,
+   "desde": 39999,
    "hay": true,
-   "portada": "img/combo-6320.jpg",
+   "portada": null,
    "juegos": [
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    },
     {
      "titulo": "Crash Team Racing Nitro-Fueled",
      "imagen": "img/crash-team-racing-nitro-fueled.webp"
@@ -745,25 +741,37 @@
      "imagen": "img/spyro-reignited-trilogy.webp"
     },
     {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
     },
     {
-     "titulo": "Call of Duty®: Modern Warfare® Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
     }
    ],
    "opciones": [
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 40000,
+     "precio": 39999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 40000,
+     "precio": 39999,
      "hay": true
     }
    ]
@@ -842,59 +850,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 35000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6482,
-   "titulo": "COMBO CRASHCODJUST",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 39999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Spyro Reignited Trilogy",
-     "imagen": "img/spyro-reignited-trilogy.webp"
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 39999,
      "hay": true
     }
    ]
