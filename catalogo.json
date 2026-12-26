@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T15:16:54.423Z",
+ "generado": "2026-12-26T15:26:44.549Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -730,7 +730,7 @@
    "clase": "combo",
    "desde": 39999,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6482.jpg",
    "juegos": [
     {
      "titulo": "Crash Team Racing Nitro-Fueled",
