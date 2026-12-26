@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T00:02:30.721Z",
+ "generado": "2026-12-26T00:04:50.067Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -374,6 +374,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 25000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6478,
+   "titulo": "COMBO MLBMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 18000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "MLB The Show 21 PS4",
+     "imagen": "img/mlb-the-show-21-ps4.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 18000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 18000,
      "hay": true
     }
    ]
@@ -809,39 +842,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 35000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6478,
-   "titulo": "COMBO MLBMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 18000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "MLB The Show 21 PS4",
-     "imagen": "img/mlb-the-show-21-ps4.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 18000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 18000,
      "hay": true
     }
    ]
