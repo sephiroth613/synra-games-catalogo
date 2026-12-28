@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T13:58:26.353Z",
+ "generado": "2026-12-28T14:45:38.993Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -665,6 +665,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 52000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6537,
+   "titulo": "Ancestors: The Humankind Odyssey",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 67999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Ancestors: The Humankind Odyssey",
+     "imagen": "img/ancestors-the-humankind-odyssey.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 67999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 67999,
      "hay": true
     }
    ]
