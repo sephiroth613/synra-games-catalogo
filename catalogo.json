@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T01:39:50.447Z",
+ "generado": "2026-12-28T12:51:58.330Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -10102,6 +10102,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 133999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 120,
+   "titulo": "SnowRunner",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 51999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "SnowRunner",
+     "imagen": "img/snowrunner.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 51999,
      "hay": true
     }
    ]
