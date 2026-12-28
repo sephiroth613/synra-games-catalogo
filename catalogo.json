@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-28T17:02:48.312Z",
+ "generado": "2026-12-28T17:45:42.424Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -728,6 +728,35 @@
    ]
   },
   {
+   "id": 6547,
+   "titulo": "Castle Crashers Remastered",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 51999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Castle Crashers Remastered",
+     "imagen": "img/castle-crashers-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 51999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6334,
    "titulo": "COD Black Ops II + MK11 + Crash Bundle",
    "gancho": null,
@@ -908,35 +937,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6293,
-   "titulo": "Cuphead & The Delicious Last Course",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 67999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Cuphead & The Delicious Last Course",
-     "imagen": "img/cuphead-the-delicious-last-course.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 67999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 67999,
      "hay": true
     }
    ]
@@ -1814,6 +1814,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6293,
+   "titulo": "Cuphead & The Delicious Last Course",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 67999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Cuphead & The Delicious Last Course",
+     "imagen": "img/cuphead-the-delicious-last-course.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 67999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 67999,
      "hay": true
     }
    ]
