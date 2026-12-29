@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T02:04:11.078Z",
+ "generado": "2026-12-29T03:28:35.785Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -546,6 +546,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 4943,
+   "titulo": "Cuphead",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 34000,
+   "hay": true,
+   "portada": "img/combo-4943.jpg",
+   "juegos": [
+    {
+     "titulo": "Cuphead",
+     "imagen": "img/cuphead.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 34000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 34000,
      "hay": true
     }
    ]
@@ -1576,35 +1605,6 @@
      "consola": "PS4",
      "rol": "",
      "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 4943,
-   "titulo": "Cuphead",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 36000,
-   "hay": true,
-   "portada": "img/combo-4943.jpg",
-   "juegos": [
-    {
-     "titulo": "Cuphead",
-     "imagen": "img/cuphead.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 36000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 36000,
      "hay": true
     }
    ]
