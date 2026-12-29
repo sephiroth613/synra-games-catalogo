@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T15:56:38.400Z",
+ "generado": "2026-12-29T15:57:50.169Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -401,7 +401,7 @@
    "clase": "combo",
    "desde": 25000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6474.jpg",
    "juegos": [
     {
      "titulo": "Mad Max",
