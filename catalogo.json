@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T17:17:23.427Z",
+ "generado": "2026-12-29T18:49:55.567Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -460,41 +460,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 18000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5960,
-   "titulo": "COMBO BATMANBURNOUT",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 23000,
-   "hay": true,
-   "portada": "img/combo-5960.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Knight",
-     "imagen": "img/batman-arkham-knight.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Asylum",
-     "imagen": "img/batman-arkham-asylum.webp"
-    },
-    {
-     "titulo": "Batman: Arkham City",
-     "imagen": "img/batman-arkham-city.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 23000,
      "hay": true
     }
    ]
