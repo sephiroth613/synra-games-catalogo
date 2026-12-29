@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T14:45:36.524Z",
+ "generado": "2026-12-29T14:55:00.155Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -860,72 +860,6 @@
    ]
   },
   {
-   "id": 6316,
-   "titulo": "Cuphead - The Delicious Last Course",
-   "gancho": null,
-   "clase": "individual",
-   "desde": 38999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Cuphead - The Delicious Last Course",
-     "imagen": "img/cuphead-the-delicious-last-course.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6318,
-   "titulo": "Dead Island Definitive Edition + Rabbids + Borderlands 3 PS4 & PS5",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-6318.jpg",
-   "juegos": [
-    {
-     "titulo": "Borderlands 3 PS4™ & PS5™",
-     "imagen": "img/borderlands-3-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Rabbids®: Party of Legends",
-     "imagen": "img/rabbids-party-of-legends.webp"
-    },
-    {
-     "titulo": "Dead Island Definitive Edition",
-     "imagen": "img/dead-island-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6323,
    "titulo": "Gang Beasts + Sniper Ghost Warrior Contracts 2 + WRC 7 FIA World Rally Champions",
    "gancho": null,
@@ -1061,43 +995,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 22999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6317,
-   "titulo": "Mortal Kombat X + Unravel Two + Batman",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-6317.jpg",
-   "juegos": [
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Batman: Arkham Knight",
-     "imagen": "img/batman-arkham-knight.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 30000,
      "hay": true
     }
    ]
@@ -1737,6 +1634,35 @@
    ]
   },
   {
+   "id": 6316,
+   "titulo": "Cuphead - The Delicious Last Course",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Cuphead - The Delicious Last Course",
+     "imagen": "img/cuphead-the-delicious-last-course.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6293,
    "titulo": "Cuphead & The Delicious Last Course",
    "gancho": null,
@@ -1827,6 +1753,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 264999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6318,
+   "titulo": "Dead Island Definitive Edition + Rabbids + Borderlands 3 PS4 & PS5",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": "img/combo-6318.jpg",
+   "juegos": [
+    {
+     "titulo": "Borderlands 3 PS4™ & PS5™",
+     "imagen": "img/borderlands-3-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Rabbids®: Party of Legends",
+     "imagen": "img/rabbids-party-of-legends.webp"
+    },
+    {
+     "titulo": "Dead Island Definitive Edition",
+     "imagen": "img/dead-island-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
@@ -2059,6 +2022,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 67999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6317,
+   "titulo": "Mortal Kombat X + Unravel Two + Batman",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 30000,
+   "hay": true,
+   "portada": "img/combo-6317.jpg",
+   "juegos": [
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Batman: Arkham Knight",
+     "imagen": "img/batman-arkham-knight.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 30000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 30000,
      "hay": true
     }
    ]
