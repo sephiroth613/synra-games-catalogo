@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T20:22:54.629Z",
+ "generado": "2026-12-29T20:32:02.602Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -459,6 +459,47 @@
    ]
   },
   {
+   "id": 6605,
+   "titulo": "COMBO SONICUNRAVJUST",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 22000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Sonic Colors: Ultimate - Digital Deluxe",
+     "imagen": "img/sonic-colors-ultimate-digital-deluxe.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6138,
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
@@ -666,47 +707,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 51999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6605,
-   "titulo": "COMBO SONICUNRAVJUST",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 22000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Sonic Colors: Ultimate - Digital Deluxe",
-     "imagen": "img/sonic-colors-ultimate-digital-deluxe.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 22000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 22000,
      "hay": true
     }
    ]
