@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T12:40:17.318Z",
+ "generado": "2026-12-29T12:45:42.252Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -786,47 +786,6 @@
    ]
   },
   {
-   "id": 6334,
-   "titulo": "COD Black Ops II + MK11 + Crash Bundle",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 35000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Black Ops II",
-     "imagen": "img/call-of-duty-black-ops-ii.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 35000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 35000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6325,
    "titulo": "COD Black Ops III + Metro Exodus + Overcooked",
    "gancho": null,
@@ -896,47 +855,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6330,
-   "titulo": "COMBO COD BLACK OPS + MK11 + CRASH BUNDLE",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 35000,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Black Ops II",
-     "imagen": "img/call-of-duty-black-ops-ii.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 35000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 35000,
      "hay": true
     }
    ]
