@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T15:52:16.157Z",
+ "generado": "2026-12-29T15:56:38.400Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -438,7 +438,7 @@
    "clase": "combo",
    "desde": 18000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6478.jpg",
    "juegos": [
     {
      "titulo": "MLB The Show 21 PS4",
