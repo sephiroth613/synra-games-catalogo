@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T16:00:22.388Z",
+ "generado": "2026-12-29T16:12:37.076Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -335,7 +335,7 @@
    "clase": "combo",
    "desde": 51000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6362.jpg",
    "juegos": [
     {
      "titulo": "Call of Duty: Black Ops III - Zombies Chronicles Edition",
