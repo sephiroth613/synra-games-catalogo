@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T15:59:12.544Z",
+ "generado": "2026-12-29T16:00:22.388Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -368,7 +368,7 @@
    "clase": "combo",
    "desde": 22000,
    "hay": true,
-   "portada": null,
+   "portada": "img/combo-6448.jpg",
    "juegos": [
     {
      "titulo": "Crash Bandicoot N. Sane Trilogy",
