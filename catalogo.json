@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-29T21:13:08.001Z",
+ "generado": "2026-12-29T21:22:57.879Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -30,6 +30,12 @@
     }
    ],
    "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38000,
+     "hay": true
+    },
     {
      "consola": "PS5",
      "rol": "",
