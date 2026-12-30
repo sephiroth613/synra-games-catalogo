@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:52:11.278Z",
+ "generado": "2026-12-30T21:52:40.448Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -760,6 +760,43 @@
      "consola": "PS5",
      "rol": "",
      "precio": 51999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6649,
+   "titulo": "PACK ACCIÓN + TERROR",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 51000,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "Call of Duty: Black Ops III - Zombies Chronicles Edition",
+     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Resident Evil 6",
+     "imagen": "img/resident-evil-6.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 51000,
      "hay": true
     }
    ]
