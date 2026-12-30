@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T16:57:12.070Z",
+ "generado": "2026-12-30T21:18:34.396Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -237,39 +237,6 @@
    ]
   },
   {
-   "id": 6408,
-   "titulo": "COMBO BLACKOPS7-METRO EXODUS",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 135000,
-   "hay": true,
-   "portada": "img/combo-6408.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
-     "imagen": "img/call-of-duty-black-ops-7-cross-gen-bundle.webp"
-    },
-    {
-     "titulo": "Metro Exodus: Gold Edition",
-     "imagen": "img/metro-exodus-gold-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 135000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 135000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6464,
    "titulo": "COMBO BURNOMORTARISE",
    "gancho": null,
@@ -480,6 +447,72 @@
      "consola": "PS5",
      "rol": "",
      "precio": 24000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6407,
+   "titulo": "COMBO ASSASIN-RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 50000,
+   "hay": true,
+   "portada": "img/combo-6407.jpg",
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed® Mirage",
+     "imagen": "img/assassin-s-creed-mirage.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 50000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 50000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6408,
+   "titulo": "COMBO BLACKOPS7-METRO EXODUS",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 128000,
+   "hay": true,
+   "portada": "img/combo-6408.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty®: Black Ops 7 - Cross-Gen Bundle",
+     "imagen": "img/call-of-duty-black-ops-7-cross-gen-bundle.webp"
+    },
+    {
+     "titulo": "Metro Exodus: Gold Edition",
+     "imagen": "img/metro-exodus-gold-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 128000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 128000,
      "hay": true
     }
    ]
@@ -719,39 +752,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6407,
-   "titulo": "COMBO ASSASIN-RAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 53000,
-   "hay": true,
-   "portada": "img/combo-6407.jpg",
-   "juegos": [
-    {
-     "titulo": "Assassin's Creed® Mirage",
-     "imagen": "img/assassin-s-creed-mirage.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 53000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 53000,
      "hay": true
     }
    ]
