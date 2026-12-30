@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T21:40:43.487Z",
+ "generado": "2026-12-30T21:43:54.301Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -401,6 +401,43 @@
    ]
   },
   {
+   "id": 6648,
+   "titulo": "SONIC + AC VALHALLA + JUST CAUSE 3",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 39999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "SONIC X SHADOW GENERATIONS PS4 & PS5",
+     "imagen": "img/sonic-x-shadow-generations-ps4-ps5.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Valhalla",
+     "imagen": "img/assassin-s-creed-valhalla.webp"
+    },
+    {
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 39999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 39999,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6138,
    "titulo": "COMBO COD WWII + Tomb Raider + COD MW2 Campaign Remastered",
    "gancho": null,
@@ -723,43 +760,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 51999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6648,
-   "titulo": "SONIC + AC VALHALLA + JUST CAUSE 3",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 39999,
-   "hay": true,
-   "portada": null,
-   "juegos": [
-    {
-     "titulo": "SONIC X SHADOW GENERATIONS PS4 & PS5",
-     "imagen": "img/sonic-x-shadow-generations-ps4-ps5.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Valhalla",
-     "imagen": "img/assassin-s-creed-valhalla.webp"
-    },
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 39999,
      "hay": true
     }
    ]
