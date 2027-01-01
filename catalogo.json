@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:07:21.691Z",
+ "generado": "2027-01-01T18:45:47.439Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -210,39 +210,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 18000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6407,
-   "titulo": "COMBO ASSASIN-RAIDER",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 50000,
-   "hay": true,
-   "portada": "img/combo-6407.jpg",
-   "juegos": [
-    {
-     "titulo": "Assassin's Creed® Mirage",
-     "imagen": "img/assassin-s-creed-mirage.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 50000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 50000,
      "hay": true
     }
    ]
@@ -515,6 +482,39 @@
      "consola": "PS5",
      "rol": "",
      "precio": 39999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6407,
+   "titulo": "COMBO ASSASIN-RAIDER",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 53000,
+   "hay": true,
+   "portada": "img/combo-6407.jpg",
+   "juegos": [
+    {
+     "titulo": "Assassin's Creed® Mirage",
+     "imagen": "img/assassin-s-creed-mirage.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 53000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 53000,
      "hay": true
     }
    ]
