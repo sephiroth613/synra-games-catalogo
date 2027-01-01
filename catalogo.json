@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T19:31:48.636Z",
+ "generado": "2027-01-01T19:44:49.592Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -261,6 +261,45 @@
      "consola": "PS5",
      "rol": "",
      "precio": 23000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6198,
+   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 38000,
+   "hay": true,
+   "portada": "img/combo-6198.jpg",
+   "juegos": [
+    {
+     "titulo": "Far Cry 5",
+     "imagen": "img/far-cry-5.webp"
+    },
+    {
+     "titulo": "Far Cry New Dawn",
+     "imagen": "img/far-cry-new-dawn.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
+     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
+    },
+    {
+     "titulo": "Dead Island 2",
+     "imagen": "img/dead-island-2.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38000,
      "hay": true
     }
    ]
@@ -615,51 +654,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6198,
-   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 38000,
-   "hay": true,
-   "portada": "img/combo-6198.jpg",
-   "juegos": [
-    {
-     "titulo": "Far Cry 5",
-     "imagen": "img/far-cry-5.webp"
-    },
-    {
-     "titulo": "Far Cry New Dawn",
-     "imagen": "img/far-cry-new-dawn.webp"
-    },
-    {
-     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
-     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
-    },
-    {
-     "titulo": "Dead Island 2",
-     "imagen": "img/dead-island-2.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 38000,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38000,
      "hay": true
     }
    ]
