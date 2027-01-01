@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T19:44:49.592Z",
+ "generado": "2027-01-01T19:45:47.274Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -266,45 +266,6 @@
    ]
   },
   {
-   "id": 6198,
-   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 38000,
-   "hay": true,
-   "portada": "img/combo-6198.jpg",
-   "juegos": [
-    {
-     "titulo": "Far Cry 5",
-     "imagen": "img/far-cry-5.webp"
-    },
-    {
-     "titulo": "Far Cry New Dawn",
-     "imagen": "img/far-cry-new-dawn.webp"
-    },
-    {
-     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
-     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
-    },
-    {
-     "titulo": "Dead Island 2",
-     "imagen": "img/dead-island-2.webp"
-    },
-    {
-     "titulo": "Child of Light",
-     "imagen": "img/child-of-light.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 38000,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6482,
    "titulo": "COD MW Remastered + Crash Team Racing Nitro-Fueled + Spyro Game Bundle + Crash B",
    "gancho": null,
@@ -560,6 +521,45 @@
    ]
   },
   {
+   "id": 6198,
+   "titulo": "Far Cry 5+New Dawn + Dead Island 2 + Sniper GW",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 40000,
+   "hay": true,
+   "portada": "img/combo-6198.jpg",
+   "juegos": [
+    {
+     "titulo": "Far Cry 5",
+     "imagen": "img/far-cry-5.webp"
+    },
+    {
+     "titulo": "Far Cry New Dawn",
+     "imagen": "img/far-cry-new-dawn.webp"
+    },
+    {
+     "titulo": "Sniper Ghost Warrior Contracts Full Arsenal Edition",
+     "imagen": "img/sniper-ghost-warrior-contracts-full-arsenal-edition.webp"
+    },
+    {
+     "titulo": "Dead Island 2",
+     "imagen": "img/dead-island-2.webp"
+    },
+    {
+     "titulo": "Child of Light",
+     "imagen": "img/child-of-light.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 40000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6408,
    "titulo": "COMBO BLACKOPS7-METRO EXODUS",
    "gancho": null,
@@ -588,6 +588,59 @@
      "consola": "PS5",
      "rol": "",
      "precio": 128000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6464,
+   "titulo": "COMBO BURNOMORTARISE",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 38000,
+   "hay": true,
+   "portada": "img/combo-6464.jpg",
+   "juegos": [
+    {
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Origins - GOLD EDITION",
+     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38000,
      "hay": true
     }
    ]
@@ -782,59 +835,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6464,
-   "titulo": "COMBO BURNOMORTARISE",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 39999,
-   "hay": true,
-   "portada": "img/combo-6464.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Origins - GOLD EDITION",
-     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 39999,
      "hay": true
     }
    ]
