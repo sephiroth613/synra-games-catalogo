@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T21:30:13.881Z",
+ "generado": "2027-01-01T21:43:35.646Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -462,33 +462,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 53000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6362,
-   "titulo": "COMBO CODMARVE",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 51000,
-   "hay": true,
-   "portada": "img/combo-6362.jpg",
-   "juegos": [
-    {
-     "titulo": "Call of Duty: Black Ops III - Zombies Chronicles Edition",
-     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
-    },
-    {
-     "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
-     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 51000,
      "hay": true
     }
    ]
