@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T18:48:39.628Z",
+ "generado": "2027-01-01T19:31:48.636Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -319,59 +319,6 @@
    ]
   },
   {
-   "id": 6464,
-   "titulo": "COMBO BURNOMORTARISE",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 39999,
-   "hay": true,
-   "portada": "img/combo-6464.jpg",
-   "juegos": [
-    {
-     "titulo": "Burnout Paradise Remastered",
-     "imagen": "img/burnout-paradise-remastered.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
-     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Assassin's Creed Origins - GOLD EDITION",
-     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    }
-   ]
-  },
-  {
    "id": 6605,
    "titulo": "COMBO SONICUNRAVJUST",
    "gancho": null,
@@ -515,6 +462,33 @@
      "consola": "PS5",
      "rol": "",
      "precio": 53000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6362,
+   "titulo": "COMBO CODMARVE",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 51000,
+   "hay": true,
+   "portada": "img/combo-6362.jpg",
+   "juegos": [
+    {
+     "titulo": "Call of Duty: Black Ops III - Zombies Chronicles Edition",
+     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
+    },
+    {
+     "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
+     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 51000,
      "hay": true
     }
    ]
@@ -819,34 +793,54 @@
    ]
   },
   {
-   "id": 6362,
-   "titulo": "COMBO CODMARVE",
+   "id": 6464,
+   "titulo": "COMBO BURNOMORTARISE",
    "gancho": null,
    "clase": "combo",
-   "desde": 51000,
+   "desde": 39999,
    "hay": true,
-   "portada": "img/combo-6362.jpg",
+   "portada": "img/combo-6464.jpg",
    "juegos": [
     {
-     "titulo": "Call of Duty: Black Ops III - Zombies Chronicles Edition",
-     "imagen": "img/call-of-duty-black-ops-iii-zombies-chronicles-edition.webp"
+     "titulo": "Burnout Paradise Remastered",
+     "imagen": "img/burnout-paradise-remastered.webp"
     },
     {
-     "titulo": "Marvel’s Spider-Man: Game of the Year Edition",
-     "imagen": "img/marvel-s-spider-man-game-of-the-year-edition.webp"
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    },
+    {
+     "titulo": "Rise of the Tomb Raider: 20 Year Celebration",
+     "imagen": "img/rise-of-the-tomb-raider-20-year-celebration.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Assassin's Creed Origins - GOLD EDITION",
+     "imagen": "img/assassin-s-creed-origins-gold-edition.webp"
     }
    ],
    "opciones": [
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 51000,
+     "precio": 39999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 51000,
+     "precio": 39999,
      "hay": true
     }
    ]
