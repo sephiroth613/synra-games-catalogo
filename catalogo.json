@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T15:07:29.864Z",
+ "generado": "2027-01-02T16:07:30.077Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -709,6 +709,122 @@
     {
      "titulo": "Castle Crashers Remastered",
      "imagen": "img/castle-crashers-remastered.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 52999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 52999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6741,
+   "titulo": "THE KING OF FIGHTERS ’97 GLOBAL MATCH",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "THE KING OF FIGHTERS ’97 GLOBAL MATCH",
+     "imagen": "img/the-king-of-fighters-97-global-match.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6742,
+   "titulo": "THE KING OF FIGHTERS 2000™",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "THE KING OF FIGHTERS 2000™",
+     "imagen": "img/the-king-of-fighters-2000.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6740,
+   "titulo": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 38999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "THE KING OF FIGHTERS XIII GLOBAL MATCH",
+     "imagen": "img/the-king-of-fighters-xiii-global-match.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6743,
+   "titulo": "THE KING OF FIGHTERS XV Ultimate Edition",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 52999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "THE KING OF FIGHTERS XV Ultimate Edition",
+     "imagen": "img/the-king-of-fighters-xv-ultimate-edition.webp"
     }
    ],
    "opciones": [
@@ -10896,6 +11012,35 @@
      "consola": "PS5",
      "rol": "",
      "precio": 135999,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 127,
+   "titulo": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH",
+   "gancho": null,
+   "clase": "individual",
+   "desde": 22999,
+   "hay": true,
+   "portada": null,
+   "juegos": [
+    {
+     "titulo": "King of Fighters",
+     "imagen": "img/king-of-fighters.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 22999,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 22999,
      "hay": true
     }
    ]
