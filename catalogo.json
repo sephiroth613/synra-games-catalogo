@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T21:57:02.682Z",
+ "generado": "2027-01-02T00:45:48.302Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -152,64 +152,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 40000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6474,
-   "titulo": "COMBO MADUNRAVMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 25000,
-   "hay": true,
-   "portada": "img/combo-6474.jpg",
-   "juegos": [
-    {
-     "titulo": "Mad Max",
-     "imagen": "img/mad-max.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 25000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6478,
-   "titulo": "COMBO MLBMORTA",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 18000,
-   "hay": true,
-   "portada": "img/combo-6478.jpg",
-   "juegos": [
-    {
-     "titulo": "MLB The Show 21 PS4",
-     "imagen": null
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 18000,
      "hay": true
     }
    ]
@@ -522,6 +464,64 @@
      "consola": "PS4",
      "rol": "",
      "precio": 22000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6474,
+   "titulo": "COMBO MADUNRAVMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 25000,
+   "hay": true,
+   "portada": "img/combo-6474.jpg",
+   "juegos": [
+    {
+     "titulo": "Mad Max",
+     "imagen": "img/mad-max.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 25000,
+     "hay": true
+    }
+   ]
+  },
+  {
+   "id": 6478,
+   "titulo": "COMBO MLBMORTA",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 18000,
+   "hay": true,
+   "portada": "img/combo-6478.jpg",
+   "juegos": [
+    {
+     "titulo": "MLB The Show 21 PS4",
+     "imagen": null
+    },
+    {
+     "titulo": "Mortal Kombat 11",
+     "imagen": "img/mortal-kombat-11.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 18000,
      "hay": true
     }
    ]
@@ -2423,7 +2423,7 @@
    "titulo": "Age of Empires II: Definitive Edition Premium Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2436,13 +2436,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -2874,7 +2874,7 @@
    "titulo": "ASTRO BOT",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -2887,13 +2887,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -3731,7 +3731,7 @@
    "titulo": "Call of Duty®: Black Ops Cold War - Cross-Gen Bundle PS4™ & PS5®",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -3744,13 +3744,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -3992,7 +3992,7 @@
    "titulo": "Call of Duty®: Modern Warfare® II - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4005,13 +4005,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -4021,7 +4021,7 @@
    "titulo": "Call of Duty®: Modern Warfare® III - Cross-Gen Bundle",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4034,13 +4034,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -4166,7 +4166,7 @@
    "titulo": "Captain Tsubasa: Rise of New Champions – Deluxe Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4179,13 +4179,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -4649,7 +4649,7 @@
    "titulo": "Crash™ Team Racing Nitro-Fueled - Nitros Oxide Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -4662,13 +4662,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -5626,7 +5626,7 @@
    "titulo": "EA SPORTS FC™ 26 Standard Edition PS4 & PS5",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5639,13 +5639,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -5742,7 +5742,7 @@
    "titulo": "F1® 25",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -5755,13 +5755,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -7423,7 +7423,7 @@
    "titulo": "MARVEL Tōkon: Fighting Souls",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7436,13 +7436,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -7510,7 +7510,7 @@
    "titulo": "Marvel’s Spider-Man 2",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -7523,13 +7523,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -8516,7 +8516,7 @@
    "titulo": "NBA 2K26 for PS5®",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8529,13 +8529,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -8901,7 +8901,7 @@
    "titulo": "Persona 5 Royal",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -8914,13 +8914,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
@@ -12010,7 +12010,7 @@
    "titulo": "WWE 2K25 Standard Edition",
    "gancho": null,
    "clase": "individual",
-   "desde": 202999,
+   "desde": 201999,
    "hay": true,
    "portada": null,
    "juegos": [
@@ -12023,13 +12023,13 @@
     {
      "consola": "PS4",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     },
     {
      "consola": "PS5",
      "rol": "",
-     "precio": 202999,
+     "precio": 201999,
      "hay": true
     }
    ]
