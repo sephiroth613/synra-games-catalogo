@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T19:22:00.335Z",
+ "generado": "2027-01-02T19:27:59.942Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -1002,41 +1002,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 34999,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 5783,
-   "titulo": "CRASH & KOMBAT PACK",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 30000,
-   "hay": true,
-   "portada": "img/combo-5783.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Bandicoot N. Sane Trilogy",
-     "imagen": "img/crash-bandicoot-n-sane-trilogy.webp"
-    },
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Mortal Kombat 11",
-     "imagen": "img/mortal-kombat-11.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 30000,
      "hay": true
     }
    ]
