@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-02T16:07:30.077Z",
+ "generado": "2027-01-02T19:07:22.498Z",
  "marca": "Synra Games",
  "whatsapp": "573205540422",
  "combos": [
@@ -513,6 +513,59 @@
    ]
   },
   {
+   "id": 6482,
+   "titulo": "COD MW Remastered + Crash Team Racing Nitro-Fueled + Spyro Game Bundle + Crash B",
+   "gancho": null,
+   "clase": "combo",
+   "desde": 38000,
+   "hay": true,
+   "portada": "img/combo-6482.jpg",
+   "juegos": [
+    {
+     "titulo": "Crash Team Racing Nitro-Fueled",
+     "imagen": "img/crash-team-racing-nitro-fueled.webp"
+    },
+    {
+     "titulo": "Spyro Reignited Trilogy",
+     "imagen": null
+    },
+    {
+     "titulo": "Call of Duty: Modern Warfare Remastered",
+     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
+    },
+    {
+     "titulo": "Just Cause 3: XXL Edition",
+     "imagen": "img/just-cause-3-xxl-edition.webp"
+    },
+    {
+     "titulo": "Unravel Two",
+     "imagen": "img/unravel-two.webp"
+    },
+    {
+     "titulo": "Mortal Kombat X",
+     "imagen": "img/mortal-kombat-x.webp"
+    },
+    {
+     "titulo": "Tomb Raider: Definitive Edition",
+     "imagen": "img/tomb-raider-definitive-edition.webp"
+    }
+   ],
+   "opciones": [
+    {
+     "consola": "PS4",
+     "rol": "",
+     "precio": 38000,
+     "hay": true
+    },
+    {
+     "consola": "PS5",
+     "rol": "",
+     "precio": 38000,
+     "hay": true
+    }
+   ]
+  },
+  {
    "id": 6408,
    "titulo": "COMBO BLACKOPS7-METRO EXODUS",
    "gancho": null,
@@ -867,59 +920,6 @@
      "consola": "PS5",
      "rol": "",
      "precio": 49000,
-     "hay": true
-    }
-   ]
-  },
-  {
-   "id": 6482,
-   "titulo": "COD MW Remastered + Crash Team Racing Nitro-Fueled + Spyro Game Bundle + Crash B",
-   "gancho": null,
-   "clase": "combo",
-   "desde": 39999,
-   "hay": true,
-   "portada": "img/combo-6482.jpg",
-   "juegos": [
-    {
-     "titulo": "Crash Team Racing Nitro-Fueled",
-     "imagen": "img/crash-team-racing-nitro-fueled.webp"
-    },
-    {
-     "titulo": "Spyro Reignited Trilogy",
-     "imagen": null
-    },
-    {
-     "titulo": "Call of Duty: Modern Warfare Remastered",
-     "imagen": "img/call-of-duty-modern-warfare-remastered.webp"
-    },
-    {
-     "titulo": "Just Cause 3: XXL Edition",
-     "imagen": "img/just-cause-3-xxl-edition.webp"
-    },
-    {
-     "titulo": "Unravel Two",
-     "imagen": "img/unravel-two.webp"
-    },
-    {
-     "titulo": "Mortal Kombat X",
-     "imagen": "img/mortal-kombat-x.webp"
-    },
-    {
-     "titulo": "Tomb Raider: Definitive Edition",
-     "imagen": "img/tomb-raider-definitive-edition.webp"
-    }
-   ],
-   "opciones": [
-    {
-     "consola": "PS4",
-     "rol": "",
-     "precio": 39999,
-     "hay": true
-    },
-    {
-     "consola": "PS5",
-     "rol": "",
-     "precio": 39999,
      "hay": true
     }
    ]
